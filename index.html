@@ -24,12 +24,12 @@
     </div>
     <nav class="tabs" role="tablist" aria-label="Site sections">
       <button class="tab" id="tab-home" role="tab" aria-selected="true" aria-controls="view-home" data-view="home">News</button>
-      <button class="tab" id="tab-play" role="tab" aria-selected="false" aria-controls="view-play" data-view="play">Playtester</button>
-      <button class="tab" id="tab-upload" role="tab" aria-selected="false" aria-controls="view-upload" data-view="upload">Upload</button>
-      <button class="tab" id="tab-decks" role="tab" aria-selected="false" aria-controls="view-decks" data-view="decks">Decks</button>
-      <button class="tab" id="tab-rules" role="tab" aria-selected="false" aria-controls="view-rules" data-view="rules">Rules</button>
-      <button class="tab" id="tab-discuss" role="tab" aria-selected="false" aria-controls="view-discuss" data-view="discuss">Discussion</button>
       <button class="tab" id="tab-releases" role="tab" aria-selected="false" aria-controls="view-releases" data-view="releases">Drops</button>
+      <button class="tab" id="tab-discuss" role="tab" aria-selected="false" aria-controls="view-discuss" data-view="discuss">Discussion</button>
+      <button class="tab" id="tab-play" role="tab" aria-selected="false" aria-controls="view-play" data-view="play">Playtester</button>
+      <button class="tab" id="tab-rules" role="tab" aria-selected="false" aria-controls="view-rules" data-view="rules">Rules</button>
+      <button class="tab" id="tab-decks" role="tab" aria-selected="false" aria-controls="view-decks" data-view="decks">Decks</button>
+      <button class="tab" id="tab-upload" role="tab" aria-selected="false" aria-controls="view-upload" data-view="upload">Upload</button>
     </nav>
   </div>
 </header>
@@ -95,6 +95,62 @@
       <button class="btn primary" data-goto="play">Go to the playtester</button>
       <button class="btn" data-goto="decks">Browse decks</button>
       <button class="btn" data-goto="releases">All upcoming drops</button>
+    </div>
+  </section>
+
+  <!-- RELEASES -->
+  <section class="view" id="view-releases" role="tabpanel" aria-labelledby="tab-releases">
+    <header class="page-head">
+      <h1>Upcoming drops</h1>
+    </header>
+    <p class="muted" style="max-width:72ch">Snapshot checked <b>December 1, 2026</b> against Wizards of the Coast announcements, the Scryfall set calendar, and the Star City Games / ICv2 2027 calendars. Star Trek was the last premier set of 2026. The three 2027 Universes Beyond sets below are confirmed by date only: Wizards has not announced their names, so they are listed as unannounced rather than guessed.</p>
+    <div class="timeline">
+      <div class="tl"><h3 style="margin:0">Star Trek <span class="pill">Universes Beyond</span></h3><p style="margin:2px 0"><b>Released November 13, 2026</b> · Arena November 10 · Four Commander decks, each also in a Collector's Edition. The final premier set of 2026.</p></div>
+      <div class="tl next"><h3 style="margin:0">Nauctis: The Sunken Realm <span class="pill">NEXT UP</span> <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases February 5, 2027</b> · Prerelease January 29 to February 4 · Arena February 2 · A brand new undersea plane. Standard rotates at this Prerelease: Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow and Duskmourn leave Standard. Four Commander decks announced.</p></div>
+      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>April 9, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
+      <div class="tl"><h3 style="margin:0">Kamigawa: Titanbreach <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases June 4, 2027</b> · Kamigawa, invaded by the monsters of Ikoria. (One social post showed April 9 for this set; Star City Games and Wargamer list June 4, so June 4 is what is shown.)</p></div>
+      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>August 6, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
+      <div class="tl"><h3 style="margin:0">Zhalfir <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases October 1, 2027</b> · The phased-out plane returns as a full set. <a href="https://magic.wizards.com/en/products/zhalfir" target="_blank" rel="noopener">Wizards product page</a>.</p></div>
+      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>November 19, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
+    </div>
+    <div class="notice">
+      <b>Already out in 2026:</b> Lorwyn Eclipsed (Jan 23) · Teenage Mutant Ninja Turtles (Mar 6) · Secrets of Strixhaven (Apr 24, five Commander decks, one per college) · Marvel Super Heroes (Jun 26, four Commander decks) · The Hobbit (Aug 14) · Reality Fracture (Oct 2) · Star Trek (Nov 13). Seven premier sets, and no Standard rotation during 2026.
+      <div class="small" style="margin-top:8px">Sources: <a href="https://magic.wizards.com/en/news/announcements/everything-announced-for-magic-the-gathering-in-2026" target="_blank" rel="noopener">Wizards of the Coast, Everything Announced for Magic in 2026</a> · <a href="https://www.wargamer.com/magic-the-gathering/mtg-release-schedule" target="_blank" rel="noopener">Wargamer MTG release schedule 2026–2027</a></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Also on the calendar</h3>
+      <p style="margin:0">MagicCon: Detroit runs <b>February 26–28, 2027</b>, three weeks after Nauctis launches, which usually means the next round of previews and Secret Lair drops lands there. This calendar needs a re-check after each set release, because Standard legality changes with every release.</p>
+    </div>
+  </section>
+
+  <!-- DISCUSSION -->
+  <section class="view" id="view-discuss" role="tabpanel" aria-labelledby="tab-discuss">
+    <header class="page-head">
+      <h1>Discussion</h1>
+      <p class="lede">Posts and replies stay in this tab for the session. A shared board would need a server, which this page does not have.</p>
+    </header>
+    <div class="card pinned" style="margin-bottom:14px">
+      <h2>Dec 9, 2026 update</h2>
+      <p>Lucasfilm and Wizards announced a multi-year Universes Beyond collaboration starting in 2027 for tabletop and Arena, tied to the 50th anniversary of Star Wars. No set name, cards, or dates yet, details early next year. <a href="https://www.starwars.com/news/star-wars-magic-the-gathering" target="_blank" rel="noopener">Star Wars announcement</a></p>
+      <p class="small">Thread: Star Wars in Magic, are you in or is Universes Beyond going too far?</p>
+    </div>
+    <div class="row" id="catChips" style="margin-bottom:12px">
+      <button class="btn small" data-cat="all" aria-pressed="true">All boards</button>
+      <button class="btn small" data-cat="Deck Help">Deck Help</button>
+      <button class="btn small" data-cat="Rules">Rules Questions</button>
+      <button class="btn small" data-cat="Spoilers">Spoilers &amp; Drops</button>
+      <button class="btn small" data-cat="General">General</button>
+    </div>
+    <div id="threadList"></div>
+    <div class="card" style="margin-top:14px">
+      <h3>Start a thread</h3>
+      <label for="postCat">Board</label>
+      <select id="postCat"><option>Deck Help</option><option>Rules Questions</option><option>Spoilers &amp; Drops</option><option>General</option></select>
+      <label for="postTitle">Title</label>
+      <input type="text" id="postTitle" placeholder="e.g. How many lands in a Kaalia deck that cheats everything in?" />
+      <label for="postBody">Post</label>
+      <textarea id="postBody" style="min-height:90px" placeholder="Ask the question, share the list, name the format…"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn primary" id="postBtn">Post thread</button><span class="small muted">Saved for this session only.</span></div>
     </div>
   </section>
 
@@ -233,6 +289,57 @@
     </div>
   </section>
 
+  <!-- RULES -->
+  <section class="view" id="view-rules" role="tabpanel" aria-labelledby="tab-rules">
+    <header class="page-head">
+      <h1>Rules &amp; formats</h1>
+      <p class="lede">Choosing a format sets starting life, deck size, copy limits, the mulligan, and whether commander rules are on. Sources: Wizards' format pages, the Comprehensive Rules (effective November 6, 2026), and each card's legalities from Scryfall. Legality is checked per card when a deck loads, so a ban list is not hardcoded here.</p>
+    </header>
+    <div class="table-wrap">
+    <table class="rules">
+      <tr><th>Format</th><th>Deck</th><th>Copies</th><th>Life</th><th>Card pool &amp; notes</th></tr>
+      <tr><td>Commander</td><td>Exactly 100 incl. commander</td><td>Singleton (basics excepted)</td><td>40</td><td>Nearly every card ever printed, minus the ban list (now maintained by Wizards). Commander is a legendary creature, or a planeswalker / Vehicle / Spacecraft that says it can be your commander; partners allowed. Color identity: every card must fit the commander's identity, counting mana symbols in rules text too (CR 903.4). Commander tax: +{2} for each previous cast from the command zone (CR 903.8). 21+ combat damage from the same commander loses the game (CR 903.10a). Brackets 1–5 are Wizards' power-matching tool; the Scryfall <i>game_changer</i> flag feeds the estimate.</td></tr>
+      <tr><td>Arena Brawl</td><td>Exactly 100 incl. commander</td><td>Singleton</td><td>25</td><td>Cards available on MTG Arena, including Alchemy. Commander is a legendary creature or planeswalker. No commander damage. First mulligan is free (CR 903.12g). This is the format Wizards' Brawl page describes today; it was called Historic Brawl until December 2023.</td></tr>
+      <tr><td>Standard Brawl</td><td>Exactly 60 incl. commander</td><td>Singleton</td><td>25 (2-player), 30 (multiplayer)</td><td>Standard-legal cards only (CR 903.12b). Commander can also be a Vehicle or Spacecraft with power/toughness (CR 903.12c). First mulligan free, no commander damage. Same name family as Arena Brawl, different deck size. Do not mix them up.</td></tr>
+      <tr><td>Standard</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Most recent sets only, rotating once a year after the first premier set Prerelease of the year. 2026 had no rotation; the next one lands with the Nauctis Prerelease (Feb 5, 2027), when Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn leave. Foundations stays legal until at least 2029. The legal set list below is a snapshot checked December 1, 2026, not permanent truth.</td></tr>
+      <tr><td>Modern</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Eighth Edition (2003) onward, including Modern Horizons sets. Never rotates. The format's floor is the modern card frame.</td></tr>
+      <tr><td>Pioneer</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Return to Ravnica (2012) onward. Never rotates. On Arena it was called Explorer until May 2025, when it reached parity with tabletop Pioneer.</td></tr>
+      <tr><td>Pauper</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Any card printed at common in a paper product or on Magic Online; any printing of such a card is legal. Rarity is the only pool restriction.</td></tr>
+      <tr><td>Legacy</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Every set ever printed. Never rotates. Has a ban list but no restricted list (that is Vintage).</td></tr>
+    </table>
+    </div>
+    <div class="grid2even" style="margin-top:16px">
+      <div class="card">
+        <h3>How a turn runs (CR 500.1)</h3>
+        <p class="small" style="margin:0">Five phases, always in order: <b>Beginning</b> (untap, upkeep, draw), <b>precombat main</b>, <b>combat</b> (beginning of combat, declare attackers, declare blockers, combat damage, end of combat), <b>postcombat main</b>, <b>ending</b> (end step, then cleanup: discard down to 7, damage wears off, “until end of turn” effects end). One land drop per turn (CR 305.2). Mana empties from the pool as each phase and step ends (CR 500.4). In a two-player game the first player skips their first draw (CR 103.8a); in multiplayer nobody does (CR 103.8c).</p>
+      </div>
+      <div class="card">
+        <h3>Mulligans &amp; combat</h3>
+        <p class="small" style="margin:0"><b>London mulligan (CR 103.5):</b> shuffle your hand back, draw 7, then put a number of cards equal to your mulligans taken on the bottom of your library, your choice which. Brawl and Standard Brawl: the first one is free. <b>Summoning sickness (CR 302.6):</b> a creature cannot attack or use a tap ability unless you have controlled it continuously since your most recent turn began; haste ignores it, and creatures can always block the turn they arrive. Combat damage is simultaneous; trample sends the excess past a blocker to the player.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Standard-legal sets (snapshot, checked December 1, 2026)</h3>
+      <p class="small" style="margin:0">Wilds of Eldraine · The Lost Caverns of Ixalan · Murders at Karlov Manor · Outlaws of Thunder Junction (incl. The Big Score) · Bloomburrow · Duskmourn: House of Horror · Magic: The Gathering Foundations · Aetherdrift · Tarkir: Dragonstorm · FINAL FANTASY · Edge of Eternities · Marvel's Spider-Man · Avatar: The Last Airbender · Lorwyn Eclipsed · Teenage Mutant Ninja Turtles · Secrets of Strixhaven · Marvel Super Heroes · The Hobbit · Reality Fracture · Star Trek. Twenty sets. Legality changes with every release, so treat this list as dated and re-check Wizards' Standard page.</p>
+      <p class="small muted">Sources: <a href="https://magic.wizards.com/en/formats/standard" target="_blank" rel="noopener">Wizards, Standard format page</a> · <a href="https://magic.wizards.com/en/formats/brawl" target="_blank" rel="noopener">Wizards, Brawl format page</a> · <a href="https://magic.wizards.com/en/rules" target="_blank" rel="noopener">Comprehensive Rules (Nov 6, 2026)</a> · <a href="https://scryfall.com/docs/api" target="_blank" rel="noopener">Scryfall API docs</a></p>
+    </div>
+  </section>
+
+  <!-- DECKS -->
+  <section class="view" id="view-decks" role="tabpanel" aria-labelledby="tab-decks">
+    <header class="page-head">
+      <h1>Decks</h1>
+      <p class="lede">Eight Commander decks (the four Lord of the Rings precons, the three Marvel precons, and the Diablo Kaalia build) and five lists each for Arena Brawl, Standard Brawl, Standard, Modern, Pioneer, Pauper, Legacy, and Limited. Each list was checked against Scryfall on December 1, 2026. The Lord of the Rings lists match Wizards' published decklists; the Marvel lists are from Wizards' Marvel Super Heroes Commander Decklists (June 11, 2026). Arena Brawl is not Standard-only, Standard Brawl is checked under standardbrawl legality, and the Pioneer lists are legal after the November 30, 2026 bans.</p>
+    </header>
+    <h2>Built-in decks</h2>
+    <h3 style="margin:0 0 6px">Commander · 8 decks · exactly 100 cards incl. commander · 40 life</h3>
+    <div class="deckgrid" id="deckGrid"></div>
+    <div id="formatDeckGroups"></div>
+    <h2 class="deck-block" style="margin-top:28px">From this session</h2>
+    <p class="lede">Uploaded on Upload during this visit, already matched to the card index. They stay in this tab.</p>
+    <div class="shelfgrid" id="shelfGridDecks"><div class="empty">No uploaded decks yet. Head to Upload to add the first one.</div></div>
+  </section>
+
   <!-- UPLOAD & GATHER -->
   <section class="view" id="view-upload" role="tabpanel" aria-labelledby="tab-upload">
     <header class="page-head">
@@ -280,113 +387,6 @@
       <h2>This session</h2>
       <p class="small muted">Gathered decks land here and on the Decks tab for this session, ready to load or print as proxies. They are not published. This page has no server to keep them for other visitors.</p>
       <div class="shelfgrid" id="shelfGrid"><div class="empty">No uploaded decks yet.</div></div>
-    </div>
-  </section>
-
-  <!-- DECKS -->
-  <section class="view" id="view-decks" role="tabpanel" aria-labelledby="tab-decks">
-    <header class="page-head">
-      <h1>Decks</h1>
-      <p class="lede">Eight Commander decks (the four Lord of the Rings precons, the three Marvel precons, and the Diablo Kaalia build) and five lists each for Arena Brawl, Standard Brawl, Standard, Modern, Pioneer, Pauper, Legacy, and Limited. Each list was checked against Scryfall on December 1, 2026. The Lord of the Rings lists match Wizards' published decklists; the Marvel lists are from Wizards' Marvel Super Heroes Commander Decklists (June 11, 2026). Arena Brawl is not Standard-only, Standard Brawl is checked under standardbrawl legality, and the Pioneer lists are legal after the November 30, 2026 bans.</p>
-    </header>
-    <h2>Built-in decks</h2>
-    <h3 style="margin:0 0 6px">Commander · 8 decks · exactly 100 cards incl. commander · 40 life</h3>
-    <div class="deckgrid" id="deckGrid"></div>
-    <div id="formatDeckGroups"></div>
-    <h2 class="deck-block" style="margin-top:28px">From this session</h2>
-    <p class="lede">Uploaded on Upload during this visit, already matched to the card index. They stay in this tab.</p>
-    <div class="shelfgrid" id="shelfGridDecks"><div class="empty">No uploaded decks yet. Head to Upload to add the first one.</div></div>
-  </section>
-
-  <!-- RULES -->
-  <section class="view" id="view-rules" role="tabpanel" aria-labelledby="tab-rules">
-    <header class="page-head">
-      <h1>Rules &amp; formats</h1>
-      <p class="lede">Choosing a format sets starting life, deck size, copy limits, the mulligan, and whether commander rules are on. Sources: Wizards' format pages, the Comprehensive Rules (effective November 6, 2026), and each card's legalities from Scryfall. Legality is checked per card when a deck loads, so a ban list is not hardcoded here.</p>
-    </header>
-    <div class="table-wrap">
-    <table class="rules">
-      <tr><th>Format</th><th>Deck</th><th>Copies</th><th>Life</th><th>Card pool &amp; notes</th></tr>
-      <tr><td>Commander</td><td>Exactly 100 incl. commander</td><td>Singleton (basics excepted)</td><td>40</td><td>Nearly every card ever printed, minus the ban list (now maintained by Wizards). Commander is a legendary creature, or a planeswalker / Vehicle / Spacecraft that says it can be your commander; partners allowed. Color identity: every card must fit the commander's identity, counting mana symbols in rules text too (CR 903.4). Commander tax: +{2} for each previous cast from the command zone (CR 903.8). 21+ combat damage from the same commander loses the game (CR 903.10a). Brackets 1–5 are Wizards' power-matching tool; the Scryfall <i>game_changer</i> flag feeds the estimate.</td></tr>
-      <tr><td>Arena Brawl</td><td>Exactly 100 incl. commander</td><td>Singleton</td><td>25</td><td>Cards available on MTG Arena, including Alchemy. Commander is a legendary creature or planeswalker. No commander damage. First mulligan is free (CR 903.12g). This is the format Wizards' Brawl page describes today; it was called Historic Brawl until December 2023.</td></tr>
-      <tr><td>Standard Brawl</td><td>Exactly 60 incl. commander</td><td>Singleton</td><td>25 (2-player), 30 (multiplayer)</td><td>Standard-legal cards only (CR 903.12b). Commander can also be a Vehicle or Spacecraft with power/toughness (CR 903.12c). First mulligan free, no commander damage. Same name family as Arena Brawl, different deck size. Do not mix them up.</td></tr>
-      <tr><td>Standard</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Most recent sets only, rotating once a year after the first premier set Prerelease of the year. 2026 had no rotation; the next one lands with the Nauctis Prerelease (Feb 5, 2027), when Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn leave. Foundations stays legal until at least 2029. The legal set list below is a snapshot checked December 1, 2026, not permanent truth.</td></tr>
-      <tr><td>Modern</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Eighth Edition (2003) onward, including Modern Horizons sets. Never rotates. The format's floor is the modern card frame.</td></tr>
-      <tr><td>Pioneer</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Return to Ravnica (2012) onward. Never rotates. On Arena it was called Explorer until May 2025, when it reached parity with tabletop Pioneer.</td></tr>
-      <tr><td>Pauper</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Any card printed at common in a paper product or on Magic Online; any printing of such a card is legal. Rarity is the only pool restriction.</td></tr>
-      <tr><td>Legacy</td><td>60+ main, up to 15 sideboard</td><td>Up to 4x</td><td>20</td><td>Every set ever printed. Never rotates. Has a ban list but no restricted list (that is Vintage).</td></tr>
-    </table>
-    </div>
-    <div class="grid2even" style="margin-top:16px">
-      <div class="card">
-        <h3>How a turn runs (CR 500.1)</h3>
-        <p class="small" style="margin:0">Five phases, always in order: <b>Beginning</b> (untap, upkeep, draw), <b>precombat main</b>, <b>combat</b> (beginning of combat, declare attackers, declare blockers, combat damage, end of combat), <b>postcombat main</b>, <b>ending</b> (end step, then cleanup: discard down to 7, damage wears off, “until end of turn” effects end). One land drop per turn (CR 305.2). Mana empties from the pool as each phase and step ends (CR 500.4). In a two-player game the first player skips their first draw (CR 103.8a); in multiplayer nobody does (CR 103.8c).</p>
-      </div>
-      <div class="card">
-        <h3>Mulligans &amp; combat</h3>
-        <p class="small" style="margin:0"><b>London mulligan (CR 103.5):</b> shuffle your hand back, draw 7, then put a number of cards equal to your mulligans taken on the bottom of your library, your choice which. Brawl and Standard Brawl: the first one is free. <b>Summoning sickness (CR 302.6):</b> a creature cannot attack or use a tap ability unless you have controlled it continuously since your most recent turn began; haste ignores it, and creatures can always block the turn they arrive. Combat damage is simultaneous; trample sends the excess past a blocker to the player.</p>
-      </div>
-    </div>
-    <div class="card" style="margin-top:14px">
-      <h3>Standard-legal sets (snapshot, checked December 1, 2026)</h3>
-      <p class="small" style="margin:0">Wilds of Eldraine · The Lost Caverns of Ixalan · Murders at Karlov Manor · Outlaws of Thunder Junction (incl. The Big Score) · Bloomburrow · Duskmourn: House of Horror · Magic: The Gathering Foundations · Aetherdrift · Tarkir: Dragonstorm · FINAL FANTASY · Edge of Eternities · Marvel's Spider-Man · Avatar: The Last Airbender · Lorwyn Eclipsed · Teenage Mutant Ninja Turtles · Secrets of Strixhaven · Marvel Super Heroes · The Hobbit · Reality Fracture · Star Trek. Twenty sets. Legality changes with every release, so treat this list as dated and re-check Wizards' Standard page.</p>
-      <p class="small muted">Sources: <a href="https://magic.wizards.com/en/formats/standard" target="_blank" rel="noopener">Wizards, Standard format page</a> · <a href="https://magic.wizards.com/en/formats/brawl" target="_blank" rel="noopener">Wizards, Brawl format page</a> · <a href="https://magic.wizards.com/en/rules" target="_blank" rel="noopener">Comprehensive Rules (Nov 6, 2026)</a> · <a href="https://scryfall.com/docs/api" target="_blank" rel="noopener">Scryfall API docs</a></p>
-    </div>
-  </section>
-
-  <!-- DISCUSSION -->
-  <section class="view" id="view-discuss" role="tabpanel" aria-labelledby="tab-discuss">
-    <header class="page-head">
-      <h1>Discussion</h1>
-      <p class="lede">Posts and replies stay in this tab for the session. A shared board would need a server, which this page does not have.</p>
-    </header>
-    <div class="card pinned" style="margin-bottom:14px">
-      <h2>Dec 9, 2026 update</h2>
-      <p>Lucasfilm and Wizards announced a multi-year Universes Beyond collaboration starting in 2027 for tabletop and Arena, tied to the 50th anniversary of Star Wars. No set name, cards, or dates yet, details early next year. <a href="https://www.starwars.com/news/star-wars-magic-the-gathering" target="_blank" rel="noopener">Star Wars announcement</a></p>
-      <p class="small">Thread: Star Wars in Magic, are you in or is Universes Beyond going too far?</p>
-    </div>
-    <div class="row" id="catChips" style="margin-bottom:12px">
-      <button class="btn small" data-cat="all" aria-pressed="true">All boards</button>
-      <button class="btn small" data-cat="Deck Help">Deck Help</button>
-      <button class="btn small" data-cat="Rules">Rules Questions</button>
-      <button class="btn small" data-cat="Spoilers">Spoilers &amp; Drops</button>
-      <button class="btn small" data-cat="General">General</button>
-    </div>
-    <div id="threadList"></div>
-    <div class="card" style="margin-top:14px">
-      <h3>Start a thread</h3>
-      <label for="postCat">Board</label>
-      <select id="postCat"><option>Deck Help</option><option>Rules Questions</option><option>Spoilers &amp; Drops</option><option>General</option></select>
-      <label for="postTitle">Title</label>
-      <input type="text" id="postTitle" placeholder="e.g. How many lands in a Kaalia deck that cheats everything in?" />
-      <label for="postBody">Post</label>
-      <textarea id="postBody" style="min-height:90px" placeholder="Ask the question, share the list, name the format…"></textarea>
-      <div class="row" style="margin-top:10px"><button class="btn primary" id="postBtn">Post thread</button><span class="small muted">Saved for this session only.</span></div>
-    </div>
-  </section>
-
-  <!-- RELEASES -->
-  <section class="view" id="view-releases" role="tabpanel" aria-labelledby="tab-releases">
-    <header class="page-head">
-      <h1>Upcoming drops</h1>
-    </header>
-    <p class="muted" style="max-width:72ch">Snapshot checked <b>December 1, 2026</b> against Wizards of the Coast announcements, the Scryfall set calendar, and the Star City Games / ICv2 2027 calendars. Star Trek was the last premier set of 2026. The three 2027 Universes Beyond sets below are confirmed by date only: Wizards has not announced their names, so they are listed as unannounced rather than guessed.</p>
-    <div class="timeline">
-      <div class="tl"><h3 style="margin:0">Star Trek <span class="pill">Universes Beyond</span></h3><p style="margin:2px 0"><b>Released November 13, 2026</b> · Arena November 10 · Four Commander decks, each also in a Collector's Edition. The final premier set of 2026.</p></div>
-      <div class="tl next"><h3 style="margin:0">Nauctis: The Sunken Realm <span class="pill">NEXT UP</span> <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases February 5, 2027</b> · Prerelease January 29 to February 4 · Arena February 2 · A brand new undersea plane. Standard rotates at this Prerelease: Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow and Duskmourn leave Standard. Four Commander decks announced.</p></div>
-      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>April 9, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
-      <div class="tl"><h3 style="margin:0">Kamigawa: Titanbreach <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases June 4, 2027</b> · Kamigawa, invaded by the monsters of Ikoria. (One social post showed April 9 for this set; Star City Games and Wargamer list June 4, so June 4 is what is shown.)</p></div>
-      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>August 6, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
-      <div class="tl"><h3 style="margin:0">Zhalfir <span class="pill">Magic Multiverse</span></h3><p style="margin:2px 0"><b>Releases October 1, 2027</b> · The phased-out plane returns as a full set. <a href="https://magic.wizards.com/en/products/zhalfir" target="_blank" rel="noopener">Wizards product page</a>.</p></div>
-      <div class="tl"><h3 style="margin:0">Unannounced Universes Beyond set</h3><p style="margin:2px 0"><b>November 19, 2027</b> (date confirmed; name not yet announced by Wizards).</p></div>
-    </div>
-    <div class="notice">
-      <b>Already out in 2026:</b> Lorwyn Eclipsed (Jan 23) · Teenage Mutant Ninja Turtles (Mar 6) · Secrets of Strixhaven (Apr 24, five Commander decks, one per college) · Marvel Super Heroes (Jun 26, four Commander decks) · The Hobbit (Aug 14) · Reality Fracture (Oct 2) · Star Trek (Nov 13). Seven premier sets, and no Standard rotation during 2026.
-      <div class="small" style="margin-top:8px">Sources: <a href="https://magic.wizards.com/en/news/announcements/everything-announced-for-magic-the-gathering-in-2026" target="_blank" rel="noopener">Wizards of the Coast, Everything Announced for Magic in 2026</a> · <a href="https://www.wargamer.com/magic-the-gathering/mtg-release-schedule" target="_blank" rel="noopener">Wargamer MTG release schedule 2026–2027</a></div>
-    </div>
-    <div class="card" style="margin-top:14px">
-      <h3>Also on the calendar</h3>
-      <p style="margin:0">MagicCon: Detroit runs <b>February 26–28, 2027</b>, three weeks after Nauctis launches, which usually means the next round of previews and Secret Lair drops lands there. This calendar needs a re-check after each set release, because Standard legality changes with every release.</p>
     </div>
   </section>
 
