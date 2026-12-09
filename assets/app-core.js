@@ -7,6 +7,7 @@ function showView(name){
   for(var i=0;i<views.length;i++) views[i].classList.toggle('active', views[i].id==='view-'+name);
   var tabs = document.querySelectorAll('.tab');
   for(var j=0;j<tabs.length;j++) tabs[j].setAttribute('aria-selected', tabs[j].getAttribute('data-view')===name ? 'true':'false');
+  window.scrollTo(0, 0);
 }
 document.querySelectorAll('.tab').forEach(function(t){ t.addEventListener('click', function(){ showView(t.getAttribute('data-view')); }); });
 document.querySelectorAll('[data-goto]').forEach(function(b){ b.addEventListener('click', function(){ showView(b.getAttribute('data-goto')); }); });
