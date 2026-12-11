@@ -246,13 +246,13 @@ class ParseTests(unittest.TestCase):
         self.assertFalse(status["ok"])
         self.assertIn("X_API_BEARER_TOKEN", status["detail"])
 
-    def test_tab_order_stays_with_the_open_nav_pr(self):
+    def test_tab_order(self):
         import re
         html = (ROOT / "index.html").read_text()
         labels = re.findall(r'class="tab"[^>]*>([^<]+)</button>', html)
         self.assertEqual(
             labels,
-            ["News", "Playtester", "Upload", "Decks", "Rules", "Discussion", "Drops"],
+            ["News", "Drops", "Discussion", "Playtester", "Rules", "Decks", "Upload"],
         )
         self.assertIn('src="assets/daily-feed.js"', html)
 
