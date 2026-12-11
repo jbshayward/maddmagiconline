@@ -66,6 +66,81 @@
       ]
     },
     {
+      "title": "Final Conclusion: The 3 Sets We Missed | Lorwyn, TMNT, Strixhaven | Magic: The Gathering Set Reviews",
+      "url": "https://www.youtube.com/watch?v=ZNv7_5ZakiU",
+      "source": "Tolarian Community College",
+      "source_id": "tolarian",
+      "published": "2026-12-11T16:55:42Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Tolarian Community College",
+          "url": "https://www.youtube.com/watch?v=ZNv7_5ZakiU"
+        }
+      ]
+    },
+    {
+      "title": "I Had a Random Encounter with an Eldrazi | Much Abrew",
+      "url": "https://www.youtube.com/watch?v=6AdctNSUxqE",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-11T16:00:18Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=6AdctNSUxqE"
+        }
+      ]
+    },
+    {
+      "title": "Much Abrew: I Had a Random Encounter with an Eldrazi (Standard)",
+      "url": "https://www.mtggoldfish.com/articles/much-abrew-i-had-a-random-encounter-with-an-eldrazi-standard",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-11T16:00:12Z",
+      "summary": "Random Encounter returns to spin-it-to-win-it its way to victory with some insane upgrades!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/much-abrew-i-had-a-random-encounter-with-an-eldrazi-standard"
+        }
+      ]
+    },
+    {
+      "title": "Commander Cards of the Year Awards 2026",
+      "url": "https://blog.cardkingdom.com/commander-cards-of-the-year-awards-2026/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-11T16:00:00Z",
+      "summary": "2026 has given us such a massive amount of great new cards to brew with in Commander, but what are the real highlights of the year? Which cards won out as best in class, filled niches, and have the most potential to grow? Join us as we look at the Commander Cards of the Year for 2026. THE CARDS OF THE YEAR CRITERIA Trying to pare down the best of the best…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/commander-cards-of-the-year-awards-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Magic Artists and Alterists Team Up For Art Show",
+      "url": "https://edhrec.com/articles/magic-artists-and-alterists-team-up-for-art-show/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-11T11:30:46Z",
+      "summary": "Magic in Miniature returns for its fourth incarnation, a show of nearly 400 painted cards opening in January that pairs artists with alterists. The post Magic Artists and Alterists Team Up For Art Show appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/magic-artists-and-alterists-team-up-for-art-show/"
+        }
+      ]
+    },
+    {
       "title": "The Complete Gift Guide for Magic Players | The Command Zone 779 | Gathering MTG Commander EDH",
       "url": "https://www.youtube.com/watch?v=LTIlOfNl_GI",
       "source": "The Command Zone",
@@ -92,81 +167,6 @@
         {
           "label": "The Command Zone",
           "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU7099195063.mp3?updated=1730838123"
-        }
-      ]
-    },
-    {
-      "title": "I Love Piloting Fair Decks in Pioneer",
-      "url": "https://www.youtube.com/watch?v=e46apIFquDg",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-10T16:00:07Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=e46apIFquDg"
-        }
-      ]
-    },
-    {
-      "title": "Single Scoop: I Love Piloting Fair Decks in Pioneer",
-      "url": "https://www.mtggoldfish.com/articles/single-scoop-i-love-piloting-fair-decks-in-pioneer",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-10T16:00:01Z",
-      "summary": "Its official, Pioneer has a pulse and its pretty damn fun! Lets try to see what Golgarbage does in the meta!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/single-scoop-i-love-piloting-fair-decks-in-pioneer"
-        }
-      ]
-    },
-    {
-      "title": "Which Cards Are Most Fun in Commander?",
-      "url": "https://blog.cardkingdom.com/which-cards-are-most-fun-in-commander/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-10T16:00:00Z",
-      "summary": "Among all Magic ’s formats, Commander is the one that places the highest priority on games being fun. It makes sense, since its original goal (and current culture) was to be the casual, game-night-with-your-friends version of Magic . Even the official banlist explicitly targets cards which are considered to create an un-enjoyable experience, rather than…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/which-cards-are-most-fun-in-commander/"
-        }
-      ]
-    },
-    {
-      "title": "Hydras in Commander",
-      "url": "https://edhrec.com/articles/hydras-in-commander/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-10T11:30:53Z",
-      "summary": "A guide to Hydras in Commander covers their history, how they scale with +1/+1 counters, the best commanders, and a multiheaded path to wins. The post Hydras in Commander appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/hydras-in-commander/"
-        }
-      ]
-    },
-    {
-      "title": "Shrinkflation In Magic: The Gathering",
-      "url": "https://www.youtube.com/watch?v=EX07ryKMdSE",
-      "source": "Tolarian Community College",
-      "source_id": "tolarian",
-      "published": "2026-12-09T17:15:25Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Tolarian Community College",
-          "url": "https://www.youtube.com/watch?v=EX07ryKMdSE"
         }
       ]
     },
@@ -231,17 +231,17 @@
       ]
     },
     {
-      "title": "Vintage 101: Europe Eternal Weekend 2026 Vintage Championships",
-      "url": "https://www.mtggoldfish.com/articles/vintage-101-europe-eternal-weekend-2026-vintage-championships",
+      "title": "The Power of Pauper: Paupergeddon December 2026",
+      "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-paupergeddon-december-2026",
       "source": "MTGGoldfish",
       "source_id": "mtggoldfish",
-      "published": "2026-12-10T16:00:01Z",
-      "summary": "Joe Dyer dives into Europe Eternal Weekend for Vintage!",
+      "published": "2026-12-11T16:00:03Z",
+      "summary": "Joe Dyer dives into Paupergeddon's Winter 2026 edition, held at Europe Eternal Weekend!",
       "kind": "article",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/vintage-101-europe-eternal-weekend-2026-vintage-championships"
+          "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-paupergeddon-december-2026"
         }
       ]
     }
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-11T05:35:54Z"
+  "generated_at": "2026-12-11T17:27:06Z"
 }
