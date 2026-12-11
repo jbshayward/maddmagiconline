@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doomsdrop-2026-12-16",
+    "name": "Marvel: Doomsdrop",
+    "date": "2026-12-16",
+    "announced": "2026-12-01",
+    "source": "MTG Secret Lair",
+    "source_id": "announced",
+    "kind": "secret-lair",
+    "url": "https://x.com/MTGSecretLair/status/2127809953536548925",
+    "verify_url": "https://publish.twitter.com/oembed?url=https://x.com/MTGSecretLair/status/2127809953536548925",
+    "verify_contains": "Doomsdrop arrives December 16",
+    "summary": "The official MTG Secret Lair account posted on December 1, 2026: \"Some thrones are earned, others—taken. Doomsdrop arrives December 16.\" The post does not name a year, a sale time, a price, or a card list. The December 16 after that post is December 16, 2026. The Secret Lair store shows a Doomsdrop banner with a Get Notified link.",
+    "date_line": "Marvel: Doomsdrop, a Secret Lair drop. The December 1, 2026 MTG Secret Lair post says it arrives December 16.",
+    "links": [
+      {
+        "label": "MTG Secret Lair on X",
+        "url": "https://x.com/MTGSecretLair/status/2127809953536548925"
+      },
+      {
+        "label": "Secret Lair store",
+        "url": "https://secretlair.wizards.com/us/#doomsdrop"
+      }
+    ]
+  }
+]

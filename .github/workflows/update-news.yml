@@ -1,0 +1,40 @@
+name: Update news and drops
+
+# The hand-edited "MaddMagicOnline daily update" commits checked Wizards
+# articles and Scryfall about once a day, and they never rewrote the Drops
+# tab. This runs often enough to catch a public announcement the same day.
+# GitHub may start a scheduled run late; four hours is still same-day.
+on:
+  schedule:
+    - cron: "15 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch public feeds
+        env:
+          # Optional. Without it, new @MTGSecretLair posts are not read.
+          # The store page, Wizards pages, Scryfall, and the saved Doomsdrop post still update.
+          X_API_BEARER_TOKEN: ${{ secrets.X_API_BEARER_TOKEN }}
+        run: python3 scripts/update_news.py
+      - name: Commit when stories or drops changed
+        run: |
+          git diff --quiet -- data/feed.json data/secret-lair-seen.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json data/secret-lair-seen.json
+          git commit -m "MaddMagicOnline news update $(date -u +'%b %-d %Y %H:%M UTC')"
+          git push
