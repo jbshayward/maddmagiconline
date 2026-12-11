@@ -4,10 +4,20 @@ name: Update news and drops
 # articles and Scryfall about once a day, and they never rewrote the Drops
 # tab. This runs often enough to catch a public announcement the same day.
 # GitHub may start a scheduled run late; four hours is still same-day.
+#
+# GitHub reads the schedule only from the default branch, and it registers
+# that schedule when the cron line changes. The hours are listed explicitly
+# and the minute is 37, away from the start of the hour, which is when
+# GitHub delays or drops scheduled runs.
+# A push that changes this file also runs the job once, because this
+# repository's GitHub App token cannot call workflow_dispatch.
 on:
   schedule:
-    - cron: "15 */4 * * *"
+    - cron: "37 0,4,8,12,16,20 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-news.yml"
 
 permissions:
   contents: write
