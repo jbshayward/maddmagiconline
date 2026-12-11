@@ -1,0 +1,112 @@
+{
+  "feeds": [
+    {
+      "id": "wizards-news",
+      "name": "Wizards of the Coast",
+      "kind": "wizards-news",
+      "url": "https://magic.wizards.com/en/news"
+    },
+    {
+      "id": "wizards-products",
+      "name": "Wizards of the Coast",
+      "kind": "wizards-products",
+      "url": "https://magic.wizards.com/en/news"
+    },
+    {
+      "id": "scryfall-sets",
+      "name": "Scryfall",
+      "kind": "scryfall-sets",
+      "url": "https://api.scryfall.com/sets"
+    },
+    {
+      "id": "scryfall-blog",
+      "name": "Scryfall",
+      "kind": "feed",
+      "url": "https://scryfall.com/blog/feed"
+    },
+    {
+      "id": "secret-lair-store",
+      "name": "Secret Lair",
+      "kind": "secret-lair-store",
+      "url": "https://secretlair.wizards.com/us/"
+    },
+    {
+      "id": "mtggoldfish",
+      "name": "MTGGoldfish",
+      "kind": "feed",
+      "url": "https://www.mtggoldfish.com/feed"
+    },
+    {
+      "id": "mtggoldfish-youtube",
+      "name": "MTGGoldfish",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
+    },
+    {
+      "id": "command-zone",
+      "name": "The Command Zone",
+      "kind": "feed",
+      "url": "https://feeds.megaphone.fm/STU7163382979"
+    },
+    {
+      "id": "command-zone-youtube",
+      "name": "The Command Zone",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
+    },
+    {
+      "id": "game-knights",
+      "name": "Game Knights",
+      "kind": "feed",
+      "url": "https://feeds.megaphone.fm/extraturnsgameknights"
+    },
+    {
+      "id": "tolarian",
+      "name": "Tolarian Community College",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
+    },
+    {
+      "id": "nitpicking-nerds",
+      "name": "Nitpicking Nerds",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
+    },
+    {
+      "id": "rhystic-studies",
+      "name": "Rhystic Studies",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
+    },
+    {
+      "id": "card-kingdom",
+      "name": "Card Kingdom",
+      "kind": "feed",
+      "url": "https://blog.cardkingdom.com/feed/"
+    },
+    {
+      "id": "card-kingdom-youtube",
+      "name": "Card Kingdom",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
+    },
+    {
+      "id": "edhrec",
+      "name": "EDHREC",
+      "kind": "feed",
+      "url": "https://edhrec.com/articles/feed"
+    },
+    {
+      "id": "magic-youtube",
+      "name": "Magic: The Gathering",
+      "kind": "feed",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZGymAvfP97qJabgqUkz4A"
+    },
+    {
+      "id": "reddit-magictcg",
+      "name": "Reddit r/magicTCG",
+      "kind": "feed",
+      "url": "https://www.reddit.com/r/magicTCG/.rss"
+    }
+  ]
+}
