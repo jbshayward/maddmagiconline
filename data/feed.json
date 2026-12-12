@@ -66,7 +66,22 @@
       ]
     },
     {
-      "title": "Final Conclusion: The 3 Sets We Missed | Lorwyn, TMNT, Strixhaven | Magic: The Gathering Set Reviews",
+      "title": "Sephiroth. Sephiroth!",
+      "url": "https://www.youtube.com/watch?v=SzeH2RemhWg",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-11T19:19:54Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=SzeH2RemhWg"
+        }
+      ]
+    },
+    {
+      "title": "Final Conclusion: Lorwyn, Teenage Mutant Ninja Turtles, Strixhaven | Magic The Gathering Set Reviews",
       "url": "https://www.youtube.com/watch?v=ZNv7_5ZakiU",
       "source": "Tolarian Community College",
       "source_id": "tolarian",
@@ -77,21 +92,6 @@
         {
           "label": "Tolarian Community College",
           "url": "https://www.youtube.com/watch?v=ZNv7_5ZakiU"
-        }
-      ]
-    },
-    {
-      "title": "I Had a Random Encounter with an Eldrazi | Much Abrew",
-      "url": "https://www.youtube.com/watch?v=6AdctNSUxqE",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-11T16:00:18Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=6AdctNSUxqE"
         }
       ]
     },
@@ -231,17 +231,17 @@
       ]
     },
     {
-      "title": "The Power of Pauper: Paupergeddon December 2026",
-      "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-paupergeddon-december-2026",
+      "title": "I Had a Random Encounter with an Eldrazi | Much Abrew",
+      "url": "https://www.youtube.com/watch?v=6AdctNSUxqE",
       "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-11T16:00:03Z",
-      "summary": "Joe Dyer dives into Paupergeddon's Winter 2026 edition, held at Europe Eternal Weekend!",
-      "kind": "article",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-11T16:00:18Z",
+      "summary": "",
+      "kind": "video",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-paupergeddon-december-2026"
+          "url": "https://www.youtube.com/watch?v=6AdctNSUxqE"
         }
       ]
     }
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-11T17:27:06Z"
+  "generated_at": "2026-12-12T10:43:59Z"
 }
