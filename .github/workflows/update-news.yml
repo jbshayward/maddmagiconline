@@ -13,7 +13,7 @@ name: Update news and drops
 # repository's GitHub App token cannot call workflow_dispatch.
 on:
   schedule:
-    - cron: "37 0,4,8,12,16,20 * * *"
+    - cron: "17 6,14,22 * * *"
   workflow_dispatch:
   push:
     paths:
