@@ -66,17 +66,47 @@
       ]
     },
     {
-      "title": "Sephiroth. Sephiroth!",
-      "url": "https://www.youtube.com/watch?v=SzeH2RemhWg",
+      "title": "The Most POWERFUL Commander Cards of 2026",
+      "url": "https://www.youtube.com/watch?v=WAIKIo8Xht0",
+      "source": "Nitpicking Nerds",
+      "source_id": "nitpicking-nerds",
+      "published": "2026-12-12T21:00:10Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Nitpicking Nerds",
+          "url": "https://www.youtube.com/watch?v=WAIKIo8Xht0"
+        }
+      ]
+    },
+    {
+      "title": "Is this Aura Farming?",
+      "url": "https://www.youtube.com/watch?v=4x9Mt_G798I",
       "source": "MTGGoldfish",
       "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-11T19:19:54Z",
+      "published": "2026-12-12T16:00:06Z",
       "summary": "",
       "kind": "video",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=SzeH2RemhWg"
+          "url": "https://www.youtube.com/watch?v=4x9Mt_G798I"
+        }
+      ]
+    },
+    {
+      "title": "Single Scoop: Is this Aura Farming?",
+      "url": "https://www.mtggoldfish.com/articles/single-scoop-is-this-aura-farming",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-12T16:00:00Z",
+      "summary": "I believe this deck is Aura-maxxing ??",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/single-scoop-is-this-aura-farming"
         }
       ]
     },
@@ -92,21 +122,6 @@
         {
           "label": "Tolarian Community College",
           "url": "https://www.youtube.com/watch?v=ZNv7_5ZakiU"
-        }
-      ]
-    },
-    {
-      "title": "Much Abrew: I Had a Random Encounter with an Eldrazi (Standard)",
-      "url": "https://www.mtggoldfish.com/articles/much-abrew-i-had-a-random-encounter-with-an-eldrazi-standard",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-11T16:00:12Z",
-      "summary": "Random Encounter returns to spin-it-to-win-it its way to victory with some insane upgrades!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/much-abrew-i-had-a-random-encounter-with-an-eldrazi-standard"
         }
       ]
     },
@@ -186,21 +201,6 @@
       ]
     },
     {
-      "title": "Commander Cards You Should Buy NOW (December 2026)",
-      "url": "https://www.youtube.com/watch?v=CLGLEpn9gyI",
-      "source": "Nitpicking Nerds",
-      "source_id": "nitpicking-nerds",
-      "published": "2026-12-03T21:00:22Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Nitpicking Nerds",
-          "url": "https://www.youtube.com/watch?v=CLGLEpn9gyI"
-        }
-      ]
-    },
-    {
       "title": "We Built RANDOM Commanders | Extra Turns 78",
       "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU4459203912.mp3",
       "source": "Game Knights",
@@ -216,17 +216,17 @@
       ]
     },
     {
-      "title": "Skelly Tee / RESONATOR / Fav Magic Card This Year",
-      "url": "https://www.youtube.com/watch?v=xU3Hdb30syA",
-      "source": "Rhystic Studies",
-      "source_id": "rhystic-studies",
-      "published": "2026-11-21T14:36:44Z",
+      "title": "Sephiroth. Sephiroth!",
+      "url": "https://www.youtube.com/watch?v=SzeH2RemhWg",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-11T19:19:54Z",
       "summary": "",
       "kind": "video",
       "links": [
         {
-          "label": "Rhystic Studies",
-          "url": "https://www.youtube.com/watch?v=xU3Hdb30syA"
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=SzeH2RemhWg"
         }
       ]
     },
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-12T10:43:59Z"
+  "generated_at": "2026-12-13T04:51:31Z"
 }
