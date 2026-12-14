@@ -444,3 +444,33 @@ footer{
   .sheet img{width:63mm;height:88mm;aspect-ratio:auto}
   .sheet .scell{width:63mm;height:88mm;aspect-ratio:auto}
 }
+
+/* Home view, logo link, back to top, stable tab switching */
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{overflow-x:clip}
+@supports not (overflow-x:clip){body{overflow-x:hidden}}
+.brand{color:inherit;text-decoration:none;cursor:pointer;border-radius:12px}
+.brand:hover{color:inherit}
+.brand:hover .bname{color:#ffe7b0}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.home-head{margin-top:0}
+.home-head h1{margin-bottom:.2em}
+.home-latest{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:22px;align-items:start}
+.home-col{min-width:0}
+.home-news{grid-template-columns:1fr}
+.home-col .dates-card{margin-top:0}
+.to-top{
+  position:fixed;right:max(14px, env(safe-area-inset-right));bottom:max(16px, env(safe-area-inset-bottom));z-index:50;
+  min-height:44px;min-width:44px;padding:8px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--gold);color:var(--accent-ink);
+  font-family:var(--sans);font-weight:700;font-size:.95rem;box-shadow:0 8px 18px rgba(0,0,0,.4);
+}
+.to-top[hidden]{display:none}
+@media (max-width:860px){
+  .home-latest{grid-template-columns:1fr;gap:18px}
+  .tab{min-height:44px;padding:10px 14px}
+}
+/* Keep the home "Latest" section short: trim long summaries */
+.home-news .news-card > p:not(.small){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#homeLatestDrops .tl p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#homeLatestDrops .tl{padding-bottom:12px}
