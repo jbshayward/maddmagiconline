@@ -65,8 +65,9 @@
       if (html.length) {
         var holder = document.createElement("template");
         holder.innerHTML = html.join("");
-        var first = grid.querySelector("article");
-        grid.insertBefore(holder.content, first);
+        var pinned = grid.querySelectorAll('article[data-pinned="true"]');
+        var anchor = pinned.length ? pinned[pinned.length - 1].nextSibling : grid.querySelector("article");
+        grid.insertBefore(holder.content, anchor);
       }
     }
 
