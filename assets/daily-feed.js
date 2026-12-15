@@ -161,6 +161,22 @@
         timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric"
       });
     } catch (e) { stamp = longStamp(feed.generated_at); }
+    var pinnedDate = document.querySelector('#dailyNews article[data-pinned="true"] .news-date');
+    var pinnedStamp = pinnedDate ? pinnedDate.textContent : "";
+    var pinnedMatch = /(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2}),\s+(\d{4})/.exec(pinnedStamp);
+    if (pinnedMatch) {
+      var monthNames = {Jan:"January",Feb:"February",Mar:"March",Apr:"April",May:"May",Jun:"June",Jul:"July",Aug:"August",Sep:"September",Oct:"October",Nov:"November",Dec:"December"};
+      var pinnedLong = monthNames[pinnedMatch[1]] + " " + (+pinnedMatch[2]) + ", " + pinnedMatch[3];
+      if (!stamp || new Date(pinnedLong) > new Date(stamp)) stamp = pinnedLong;
+    }
+    var pinnedDate = document.querySelector('#dailyNews article[data-pinned="true"] .news-date');
+    var pinnedStamp = pinnedDate ? pinnedDate.textContent : "";
+    var pinnedMatch = /(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2}),\s+(\d{4})/.exec(pinnedStamp);
+    if (pinnedMatch) {
+      var monthNames = {Jan:"January",Feb:"February",Mar:"March",Apr:"April",May:"May",Jun:"June",Jul:"July",Aug:"August",Sep:"September",Oct:"October",Nov:"November",Dec:"December"};
+      var pinnedLong = monthNames[pinnedMatch[1]] + " " + (+pinnedMatch[2]) + ", " + pinnedMatch[3];
+      if (!stamp || new Date(pinnedLong) > new Date(stamp)) stamp = pinnedLong;
+    }
     if (stamp) {
       var kicker = document.querySelector("#view-home .kicker");
       if (kicker) kicker.textContent = "Updated " + stamp;
