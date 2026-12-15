@@ -66,6 +66,21 @@
       ]
     },
     {
+      "title": "The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks",
+      "url": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-15T11:30:39Z",
+      "summary": "Tyler builds a $55 mono-green Squirrels deck for The Unbeatable Squirrel Girl, doubling her army with ramp, card draw, and changelings. The post The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks/"
+        }
+      ]
+    },
+    {
       "title": "Podcast 618: Will Star Wars Break Magic: the Gathering?",
       "url": "https://www.mtggoldfish.com/articles/podcast-618-will-star-wars-break-magic-the-gathering",
       "source": "MTGGoldfish",
@@ -122,21 +137,6 @@
         {
           "label": "The Command Zone",
           "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU8111771459.mp3?updated=1730838123"
-        }
-      ]
-    },
-    {
-      "title": "EDHREC Reacts to December Bracket Changes",
-      "url": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-14T17:25:50Z",
-      "summary": "Morgan, Dana, and Nick weigh in on the new Commander Brackets, from Bracket 3 finally having identity to which banned cards could now come back. The post EDHREC Reacts to December Bracket Changes appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes/"
         }
       ]
     },
@@ -216,32 +216,32 @@
       ]
     },
     {
-      "title": "Commander Ban List and Game Changer Updates Now Live",
-      "url": "https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live/",
+      "title": "Commander Deck Tech: Blor the Impervious",
+      "url": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/",
       "source": "EDHREC",
       "source_id": "edhrec",
-      "published": "2026-12-14T16:40:53Z",
-      "summary": "The Commander Format Panel have released many updates to Commander. This article deals with the ban list and Game Changer updates. The post Commander Ban List and Game Changer Updates Now Live appeared first on EDHREC .",
+      "published": "2026-12-15T11:30:11Z",
+      "summary": "Want to threaten your Commander pods with an impervious Frog Warrior? Blor is here to Voltron up and smash life totals! The post Commander Deck Tech: Blor the Impervious appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
           "label": "EDHREC",
-          "url": "https://edhrec.com/articles/commander-ban-list-and-game-changer-updates-now-live/"
+          "url": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/"
         }
       ]
     },
     {
-      "title": "Huge Update to Commander!",
-      "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-14T16:14:13Z",
-      "summary": "Tomer goes over all the changes to the Commander Ban List and the Bracket system!",
+      "title": "Ranking All 13 Artifact Anthems",
+      "url": "https://edhrec.com/articles/ranking-all-13-artifact-anthems/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-15T11:30:09Z",
+      "summary": "Alejandro ranks all 13 Commander cards that give your artifacts an ability, from Sol Rings for all to a pile of protection options. The post Ranking All 13 Artifact Anthems appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander"
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/ranking-all-13-artifact-anthems/"
         }
       ]
     }
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-15T01:34:03Z"
+  "generated_at": "2026-12-15T14:37:54Z"
 }
