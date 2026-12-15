@@ -155,7 +155,12 @@
     var note = document.querySelector("#view-releases > p.muted");
     if (note && feed.drops_note) note.textContent = feed.drops_note;
 
-    var stamp = longStamp(feed.generated_at);
+    var stamp = "";
+    try {
+      stamp = new Date(feed.generated_at).toLocaleDateString("en-US", {
+        timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric"
+      });
+    } catch (e) { stamp = longStamp(feed.generated_at); }
     if (stamp) {
       var kicker = document.querySelector("#view-home .kicker");
       if (kicker) kicker.textContent = "Updated " + stamp;
