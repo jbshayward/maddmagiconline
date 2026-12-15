@@ -66,6 +66,21 @@
       ]
     },
     {
+      "title": "Podcast 618: Will Star Wars Break Magic: the Gathering?",
+      "url": "https://www.mtggoldfish.com/articles/podcast-618-will-star-wars-break-magic-the-gathering",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-14T21:54:53Z",
+      "summary": "The crew talks Star Wars coming to Magic and more!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/podcast-618-will-star-wars-break-magic-the-gathering"
+        }
+      ]
+    },
+    {
       "title": "Commander just changed again.",
       "url": "https://www.youtube.com/watch?v=yeUKtS8N2j4",
       "source": "Nitpicking Nerds",
@@ -137,21 +152,6 @@
         {
           "label": "Tolarian Community College",
           "url": "https://www.youtube.com/watch?v=GOMvqyVg7aY"
-        }
-      ]
-    },
-    {
-      "title": "Huge Update to Commander!",
-      "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-14T16:14:13Z",
-      "summary": "Tomer goes over all the changes to the Commander Ban List and the Bracket system!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander"
         }
       ]
     },
@@ -231,17 +231,17 @@
       ]
     },
     {
-      "title": "Commander Bracket System Sees Overhaul",
-      "url": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-14T16:09:08Z",
-      "summary": "The Commander Format Panel released a complete overhaul on the Bracket system on Monday — here's everything you need to know. The post Commander Bracket System Sees Overhaul appeared first on EDHREC .",
+      "title": "Huge Update to Commander!",
+      "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-14T16:14:13Z",
+      "summary": "Tomer goes over all the changes to the Commander Ban List and the Bracket system!",
       "kind": "article",
       "links": [
         {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul/"
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/huge-update-to-commander"
         }
       ]
     }
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-14T21:47:42Z"
+  "generated_at": "2026-12-15T01:34:03Z"
 }
