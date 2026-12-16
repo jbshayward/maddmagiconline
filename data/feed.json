@@ -66,6 +66,21 @@
       ]
     },
     {
+      "title": "The Most Annoying Commander Strategies (And How to Beat Them) | Magic: The Gathering",
+      "url": "https://www.youtube.com/watch?v=BueYW7nWQ4k",
+      "source": "Tolarian Community College",
+      "source_id": "tolarian",
+      "published": "2026-12-16T17:20:54Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Tolarian Community College",
+          "url": "https://www.youtube.com/watch?v=BueYW7nWQ4k"
+        }
+      ]
+    },
+    {
       "title": "December's Deckbuilding Contest Finalists: Last Vote of 2026 is Live!",
       "url": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/",
       "source": "EDHREC",
@@ -156,7 +171,7 @@
       ]
     },
     {
-      "title": "We Can’t Believe They Did It! More Commander Unbans | The Command Zone 780 | Magic Gathering MTG",
+      "title": "MAJOR Commander Unban and Bracket Changes | The Command Zone 780 | Magic: The Gathering MTG EDH",
       "url": "https://www.youtube.com/watch?v=vC-d5-xRQ5M",
       "source": "The Command Zone",
       "source_id": "command-zone-youtube",
@@ -182,21 +197,6 @@
         {
           "label": "The Command Zone",
           "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU8111771459.mp3?updated=1730838123"
-        }
-      ]
-    },
-    {
-      "title": "No cEDH Allowed! Play To Win Builds JLK Decks | Shuffle Up & Play 116 | Magic The Gathering Gameplay",
-      "url": "https://www.youtube.com/watch?v=GOMvqyVg7aY",
-      "source": "Tolarian Community College",
-      "source_id": "tolarian",
-      "published": "2026-12-14T17:25:46Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Tolarian Community College",
-          "url": "https://www.youtube.com/watch?v=GOMvqyVg7aY"
         }
       ]
     },
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-16T17:12:00Z"
+  "generated_at": "2026-12-16T22:43:01Z"
 }
