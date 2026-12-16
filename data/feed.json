@@ -66,6 +66,21 @@
       ]
     },
     {
+      "title": "The TL;DR of the Q4 2026 Commander Bracket Update",
+      "url": "https://blog.cardkingdom.com/the-tldr-of-the-q4-2026-commander-bracket-update/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-15T23:56:37Z",
+      "summary": "The Commander Brackets Beta issued a new update on December 14, 2026. This update saw a shake-up to the Brackets, new Gamechangers, and crucially an unban of both Sylvan Primordial and Griselbrand . The 9,000 word update article features a host of other changes, with a total of eight cards being added as GCers and four cards coming off that list. It’s a big…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/the-tldr-of-the-q4-2026-commander-bracket-update/"
+        }
+      ]
+    },
+    {
       "title": "Gavin Verhey Answers Commander Unbans and Bracket Questions",
       "url": "https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions/",
       "source": "EDHREC",
@@ -186,36 +201,6 @@
       ]
     },
     {
-      "title": "Is Abyssal Lotus Any Good?",
-      "url": "https://blog.cardkingdom.com/is-abyssal-lotus-any-good/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-14T16:00:00Z",
-      "summary": "Nauctis: The Sunken Realm is going to be the first Magic set of 2026, and they’ve given us some intriguing glimpses of the set, including a card that has an impressive lineage - Abyssal Lotus . In this article I’m going to briefly recount the history of Lotuses in Magic and discuss whether this latest Lotus compares favorably to its predecessors. Abyssal…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/is-abyssal-lotus-any-good/"
-        }
-      ]
-    },
-    {
-      "title": "We Built RANDOM Commanders | Extra Turns 78",
-      "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU4459203912.mp3",
-      "source": "Game Knights",
-      "source_id": "game-knights",
-      "published": "2026-11-24T19:00:00Z",
-      "summary": "We’re putting our brewing skills to the test as we build around RANDOM Commanders pulled from Card Kingdom’s Multiverse Mystery Slabs. On this exciting new Extra Turns, Reggie AKA Arcade makes his gameplay debut facing off against JLK, Rachel and Jordan to see who can craft the coolest deck on the fly for their surprise graded legends! When the chips are…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Game Knights",
-          "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU4459203912.mp3"
-        }
-      ]
-    },
-    {
       "title": "Griselbrand Unbanned: A Game Changer for Monoblack Commander",
       "url": "https://edhrec.com/articles/griselbrand-unbanned-a-game-changer-for-monoblack-commander/",
       "source": "EDHREC",
@@ -242,6 +227,21 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/commander-clash-podcast-282-we-react-to-griselbrand-and-sylvan-primordial-unbannings"
+        }
+      ]
+    },
+    {
+      "title": "The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks",
+      "url": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-15T11:30:39Z",
+      "summary": "Tyler builds a $55 mono-green Squirrels deck for The Unbeatable Squirrel Girl, doubling her army with ramp, card draw, and changelings. The post The Unbeatable Squirrel Girl | Squirrel Typal on a Budget | The Lost Decks appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/the-unbeatable-squirrel-girl-squirrel-typal-on-a-budget-the-lost-decks/"
         }
       ]
     }
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-15T22:43:31Z"
+  "generated_at": "2026-12-16T02:17:41Z"
 }
