@@ -66,17 +66,47 @@
       ]
     },
     {
-      "title": "Am I the Bolas? - Can You Only \"Half\" Rewind?",
-      "url": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind/",
+      "title": "December's Deckbuilding Contest Finalists: Last Vote of 2026 is Live!",
+      "url": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/",
       "source": "EDHREC",
       "source_id": "edhrec",
-      "published": "2026-12-16T11:30:31Z",
-      "summary": "There's been a misplay, but allowing the missed trigger to resolve would've changed how players played their turns. What do you do? The post Am I the Bolas? - Can You Only \"Half\" Rewind? appeared first on EDHREC .",
+      "published": "2026-12-16T17:00:27Z",
+      "summary": "Dana presents the three finalists for December's Archidekt Deckbuilding Contest, where every commander had to debut in 2026. Vote now! The post December's Deckbuilding Contest Finalists: Last Vote of 2026 is Live! appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
           "label": "EDHREC",
-          "url": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind/"
+          "url": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
+        }
+      ]
+    },
+    {
+      "title": "When My Life Total Hits Zero, YOU Die! | Against the Odds",
+      "url": "https://www.youtube.com/watch?v=ooeAHgaSLNE",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-16T16:00:11Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=ooeAHgaSLNE"
+        }
+      ]
+    },
+    {
+      "title": "Against the Odds: When My Life Total Hits Zero, YOU Die!",
+      "url": "https://www.mtggoldfish.com/articles/against-the-odds-when-my-life-total-hits-zero-you-die",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-16T16:00:04Z",
+      "summary": "It's life-swapping time!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/against-the-odds-when-my-life-total-hits-zero-you-die"
         }
       ]
     },
@@ -107,36 +137,6 @@
         {
           "label": "Magic: The Gathering",
           "url": "https://www.youtube.com/watch?v=9AcrtPurq3k"
-        }
-      ]
-    },
-    {
-      "title": "Eye've got my EYE on Pioneer",
-      "url": "https://www.youtube.com/watch?v=HDRtNhHGLH4",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-15T16:00:10Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=HDRtNhHGLH4"
-        }
-      ]
-    },
-    {
-      "title": "Single Scoop: Eye've got my EYE on Pioneer",
-      "url": "https://www.mtggoldfish.com/articles/single-scoop-eye-ve-got-my-eye-on-pioneer",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-15T16:00:03Z",
-      "summary": "Its been a blast jamming more and more pioneer to prep for 2027 and this deck is a sight to behold!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/single-scoop-eye-ve-got-my-eye-on-pioneer"
         }
       ]
     },
@@ -201,6 +201,36 @@
       ]
     },
     {
+      "title": "This Week in Legacy: Top 5 Legacy Cards of 2026",
+      "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-top-5-legacy-cards-of-2026",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-16T16:00:01Z",
+      "summary": "Joe Dyer talks about the Top 5 Legacy Cards of 2026!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-top-5-legacy-cards-of-2026"
+        }
+      ]
+    },
+    {
+      "title": "Am I the Bolas? - Can You Only \"Half\" Rewind?",
+      "url": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-16T11:30:31Z",
+      "summary": "There's been a misplay, but allowing the missed trigger to resolve would've changed how players played their turns. What do you do? The post Am I the Bolas? - Can You Only \"Half\" Rewind? appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/am-i-the-bolas-can-you-only-half-rewind/"
+        }
+      ]
+    },
+    {
       "title": "Give All the Presents With This Twisted Blim, Comedic Genius Trimmed Deck",
       "url": "https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck/",
       "source": "EDHREC",
@@ -212,36 +242,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/give-all-the-presents-with-this-twisted-blim-comedic-genius-trimmed-deck/"
-        }
-      ]
-    },
-    {
-      "title": "The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color",
-      "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-16T11:30:16Z",
-      "summary": "Kyle predicts whether each mono-colored Star Trek commander will reach 1,200 EDHREC decks within a year. Who goes Over, and who goes Under? The post The Over/Under - Predicting the Popularity of Star Trek Commanders, Part 1: Mono-Color appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color/"
-        }
-      ]
-    },
-    {
-      "title": "The 2026 Naughty or Nice List",
-      "url": "https://edhrec.com/articles/the-2026-naughty-or-nice-list/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-16T11:30:12Z",
-      "summary": "Nick sorts many of 2026's legendary creatures onto the Naughty or Nice List. Who earned a gift this year, and who's getting a lump of coal? The post The 2026 Naughty or Nice List appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/the-2026-naughty-or-nice-list/"
         }
       ]
     }
@@ -396,8 +396,8 @@
     {
       "id": "secret-lair-store",
       "name": "Secret Lair",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "3 store banners, 0 new",
       "url": "https://secretlair.wizards.com/us/"
     },
     {
@@ -505,5 +505,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-16T14:42:13Z"
+  "generated_at": "2026-12-16T17:12:00Z"
 }
