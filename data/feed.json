@@ -1,21 +1,6 @@
 {
   "news": [
     {
-      "title": "The 2026 Magic: The Gathering Holiday Promo Card",
-      "url": "https://magic.wizards.com/en/news/announcements/the-2026-magic-the-gathering-holiday-promo-card",
-      "source": "Wizards of the Coast",
-      "source_id": "wizards-news",
-      "published": "2026-12-14T18:00:00Z",
-      "summary": "Thank you to the stores, employees, partners, and friends who make the gathering truly magical.",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Wizards of the Coast",
-          "url": "https://magic.wizards.com/en/news/announcements/the-2026-magic-the-gathering-holiday-promo-card"
-        }
-      ]
-    },
-    {
       "title": "Secret Lair Announces: Doomsdrop",
       "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
       "source": "Wizards of the Coast",
@@ -46,6 +31,81 @@
       ]
     },
     {
+      "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+      "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+      "source": "Wizards of the Coast",
+      "source_id": "wizards-news",
+      "published": "2026-12-14T16:01:00Z",
+      "summary": "Announcing changes to the Commander format effective December 14, 2026.",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Wizards of the Coast",
+          "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026"
+        }
+      ]
+    },
+    {
+      "title": "Commander Cards to Pick Up Before 2027 Standard Rotates",
+      "url": "https://blog.cardkingdom.com/commander-cards-to-pick-up-before-2027-standard-rotates/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-18T18:22:23Z",
+      "summary": "It feels like it’s been forever, but we’re finally reaching another Standard rotation window. Standard rotates January 29, 2027, and we’re losing Wilds of Eldraine , The Lost Caverns of Ixalan , Murders at Karlov Manor , Outlaws of Thunder Junction & The Big Score , Bloomburrow and Duskmourn: House of Horror . Times past, cards rotating from Standard would…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/commander-cards-to-pick-up-before-2027-standard-rotates/"
+        }
+      ]
+    },
+    {
+      "title": "My Final Verdict on Star Trek Magic: The Gathering",
+      "url": "https://www.youtube.com/watch?v=pzaSPkXQimw",
+      "source": "Tolarian Community College",
+      "source_id": "tolarian",
+      "published": "2026-12-18T17:11:32Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Tolarian Community College",
+          "url": "https://www.youtube.com/watch?v=pzaSPkXQimw"
+        }
+      ]
+    },
+    {
+      "title": "These Decks Should Be Illegal | Commander Clash S20 E31",
+      "url": "https://www.mtggoldfish.com/articles/these-decks-should-be-illegal-commander-clash-s20-e31",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-18T16:00:12Z",
+      "summary": "We bring our nastiest decks this week!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/these-decks-should-be-illegal-commander-clash-s20-e31"
+        }
+      ]
+    },
+    {
+      "title": "Standard but Colors Are Banned",
+      "url": "https://www.youtube.com/watch?v=SDfrlBqytRs",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-18T16:00:08Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=SDfrlBqytRs"
+        }
+      ]
+    },
+    {
       "title": "Top 10 Howling Mines for Princess Irulan Corrino",
       "url": "https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino/",
       "source": "EDHREC",
@@ -57,21 +117,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/top-10-howling-mines-for-princess-irulan-corrino/"
-        }
-      ]
-    },
-    {
-      "title": "Pioneer and Modern Evolving After Landmark Bans",
-      "url": "https://blog.cardkingdom.com/pioneer-and-modern-evolving-after-landmark-bans/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-17T23:17:46Z",
-      "summary": "The latest Banned and Restricted announcement seems to have achieved the desired effect, with a recognizably different metagame emerging from the post-ban tournament results. The latest balance changes to official Constructed formats were posted on November 30th by the Magic Play Design team. There was no intervention into the Standard metagame, despite it…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/pioneer-and-modern-evolving-after-landmark-bans/"
         }
       ]
     },
@@ -106,51 +151,6 @@
       ]
     },
     {
-      "title": "Vintage 101: Top 5 Vintage Cards of 2026",
-      "url": "https://www.mtggoldfish.com/articles/vintage-101-top-5-vintage-cards-of-2026",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-17T16:00:01Z",
-      "summary": "Joe Dyer dives into the Top 5 Vintage Cards of 2026!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/vintage-101-top-5-vintage-cards-of-2026"
-        }
-      ]
-    },
-    {
-      "title": "The Most Annoying Commander Strategies (And How to Beat Them) | Magic: The Gathering",
-      "url": "https://www.youtube.com/watch?v=BueYW7nWQ4k",
-      "source": "Tolarian Community College",
-      "source_id": "tolarian",
-      "published": "2026-12-16T17:20:54Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Tolarian Community College",
-          "url": "https://www.youtube.com/watch?v=BueYW7nWQ4k"
-        }
-      ]
-    },
-    {
-      "title": "When My Life Total Hits Zero, YOU Die! | Against the Odds",
-      "url": "https://www.youtube.com/watch?v=ooeAHgaSLNE",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-16T16:00:11Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=ooeAHgaSLNE"
-        }
-      ]
-    },
-    {
       "title": "WeeklyMTG | Commander Format Update - December 2026",
       "url": "https://www.youtube.com/watch?v=9AcrtPurq3k",
       "source": "Magic: The Gathering",
@@ -181,62 +181,62 @@
       ]
     },
     {
-      "title": "Commander Makeover-Chatterfang, Squirrel General",
+      "title": "The Power of Pauper: Top 5 Pauper Cards of 2026",
+      "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-top-5-pauper-cards-of-2026",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-18T16:00:02Z",
+      "summary": "Joe Dyer dives into the Top 5 Pauper cards of 2026!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-top-5-pauper-cards-of-2026"
+        }
+      ]
+    },
+    {
+      "title": "Much Abrew: Standard but Colors Are Banned",
+      "url": "https://www.mtggoldfish.com/articles/much-abrew-standard-but-colors-are-banned",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-18T16:00:01Z",
+      "summary": "Today we're playing control, but it's completely colorless!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/much-abrew-standard-but-colors-are-banned"
+        }
+      ]
+    },
+    {
+      "title": "Teaching Richard About Powered Cube",
+      "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-18T15:55:27Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c"
+        }
+      ]
+    },
+    {
+      "title": "Chatterfang, Squirrel General | Commander Makeover",
       "url": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general/",
       "source": "EDHREC",
       "source_id": "edhrec",
       "published": "2026-12-18T11:30:37Z",
-      "summary": "Owain gives Chatterfang, Squirrel General a Commander Makeover, sorting through the newest Squirrel, Food, and Aristocrats cards. The post Commander Makeover-Chatterfang, Squirrel General appeared first on EDHREC .",
+      "summary": "Owain gives Chatterfang, Squirrel General a Commander Makeover, sorting through the newest Squirrel, Food, and Aristocrats cards. The post Chatterfang, Squirrel General | Commander Makeover appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general/"
-        }
-      ]
-    },
-    {
-      "title": "The Best Typal Commanders of 2026, Set by Set",
-      "url": "https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-18T11:30:05Z",
-      "summary": "| Art by Robin Olausson Intro From a typal perspective, this has been an interesting year. It started with a return to Lorwyn, a plane noted for pushing typal synergies when visited. There was also an unprecedented influx of cards, with seven sets, more than half of which were Universes Beyond. Why does Universes Beyond […] The post The Best Typal…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set/"
-        }
-      ]
-    },
-    {
-      "title": "Fire and Ice: Which Cards Are Hot and Cold for otag:synergy-enchantment?",
-      "url": "https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-otagsynergy-enchantment/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-18T11:30:00Z",
-      "summary": "Julia digs into the synergy-enchantment otag to find which enchantment payoffs are heating up and cooling down, then builds the ideal list. The post Fire and Ice: Which Cards Are Hot and Cold for otag:synergy-enchantment? appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/fire-and-ice-which-cards-are-hot-and-cold-for-otagsynergy-enchantment/"
-        }
-      ]
-    },
-    {
-      "title": "Are Universes Beyond Decks Just One-Trick Ponies?",
-      "url": "https://blog.cardkingdom.com/are-universes-beyond-decks-just-one-trick-ponies/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-17T22:45:09Z",
-      "summary": "It’s hard to get perspective on history while you’re living through it. But I think it’s possible that future players will look back on 2026 as peak Universes Beyond . Not just due to the quantity or quality of different pop-culture crossovers Magic pulled off in the past 12 months, but the sheer variety of the universes involved. We’ve ranged from the…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/are-universes-beyond-decks-just-one-trick-ponies/"
         }
       ]
     }
@@ -466,5 +466,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-18T12:40:52Z"
+  "generated_at": "2026-12-18T18:52:40Z"
 }
