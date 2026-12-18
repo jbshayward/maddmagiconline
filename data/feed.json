@@ -46,6 +46,21 @@
       ]
     },
     {
+      "title": "Teaching Richard About Powered Cube",
+      "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-18T18:56:08Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c"
+        }
+      ]
+    },
+    {
       "title": "Commander Cards to Pick Up Before 2027 Standard Rotates",
       "url": "https://blog.cardkingdom.com/commander-cards-to-pick-up-before-2027-standard-rotates/",
       "source": "Card Kingdom",
@@ -87,21 +102,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/these-decks-should-be-illegal-commander-clash-s20-e31"
-        }
-      ]
-    },
-    {
-      "title": "Standard but Colors Are Banned",
-      "url": "https://www.youtube.com/watch?v=SDfrlBqytRs",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-18T16:00:08Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=SDfrlBqytRs"
         }
       ]
     },
@@ -181,6 +181,36 @@
       ]
     },
     {
+      "title": "Card Kingdom's Best Selling Artifacts in 2026 #magicthegatheringshorts #mtg #magicthegathering",
+      "url": "https://www.youtube.com/shorts/xkQ4IUyk2v8",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom-youtube",
+      "published": "2026-12-18T19:17:22Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://www.youtube.com/shorts/xkQ4IUyk2v8"
+        }
+      ]
+    },
+    {
+      "title": "Standard but Colors Are Banned",
+      "url": "https://www.youtube.com/watch?v=SDfrlBqytRs",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-18T16:00:08Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=SDfrlBqytRs"
+        }
+      ]
+    },
+    {
       "title": "The Power of Pauper: Top 5 Pauper Cards of 2026",
       "url": "https://www.mtggoldfish.com/articles/the-power-of-pauper-top-5-pauper-cards-of-2026",
       "source": "MTGGoldfish",
@@ -207,36 +237,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/much-abrew-standard-but-colors-are-banned"
-        }
-      ]
-    },
-    {
-      "title": "Teaching Richard About Powered Cube",
-      "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-18T15:55:27Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c"
-        }
-      ]
-    },
-    {
-      "title": "Chatterfang, Squirrel General | Commander Makeover",
-      "url": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-18T11:30:37Z",
-      "summary": "Owain gives Chatterfang, Squirrel General a Commander Makeover, sorting through the newest Squirrel, Food, and Aristocrats cards. The post Chatterfang, Squirrel General | Commander Makeover appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general/"
         }
       ]
     }
@@ -466,5 +466,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-18T18:52:40Z"
+  "generated_at": "2026-12-18T22:41:09Z"
 }
