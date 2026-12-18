@@ -46,6 +46,21 @@
       ]
     },
     {
+      "title": "Pioneer and Modern Evolving After Landmark Bans",
+      "url": "https://blog.cardkingdom.com/pioneer-and-modern-evolving-after-landmark-bans/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-17T23:17:46Z",
+      "summary": "The latest Banned and Restricted announcement seems to have achieved the desired effect, with a recognizably different metagame emerging from the post-ban tournament results. The latest balance changes to official Constructed formats were posted on November 30th by the Magic Play Design team. There was no intervention into the Standard metagame, despite it…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/pioneer-and-modern-evolving-after-landmark-bans/"
+        }
+      ]
+    },
+    {
       "title": "MTG in 2026 - Year in Review | 781",
       "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU9986244819.mp3?updated=1730838124",
       "source": "The Command Zone",
@@ -72,21 +87,6 @@
         {
           "label": "The Command Zone",
           "url": "https://www.youtube.com/watch?v=mduS5QzC7Hs"
-        }
-      ]
-    },
-    {
-      "title": "Nauctis: The Sunken Realm First Look",
-      "url": "https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-17T16:49:24Z",
-      "summary": "We're exploring a vast underwater plane called Nauctis: The Sunken Realm and its rich, colorful ocean depths, featuring dangerous and whimsical sea life, gargantuan deities, and more! Let's dive in, shall we? The Story Splash down into the water plane of Nauctis , an oceanic world. The gorgeous aquatic plane is a vast sea where there are no true landmasses…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/"
         }
       ]
     },
@@ -181,6 +181,36 @@
       ]
     },
     {
+      "title": "Are Universes Beyond Decks Just One-Trick Ponies?",
+      "url": "https://blog.cardkingdom.com/are-universes-beyond-decks-just-one-trick-ponies/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-17T22:45:09Z",
+      "summary": "It’s hard to get perspective on history while you’re living through it. But I think it’s possible that future players will look back on 2026 as peak Universes Beyond . Not just due to the quantity or quality of different pop-culture crossovers Magic pulled off in the past 12 months, but the sheer variety of the universes involved. We’ve ranged from the…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/are-universes-beyond-decks-just-one-trick-ponies/"
+        }
+      ]
+    },
+    {
+      "title": "Nauctis: The Sunken Realm First Look",
+      "url": "https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-17T16:49:24Z",
+      "summary": "We're exploring a vast underwater plane called Nauctis: The Sunken Realm and its rich, colorful ocean depths, featuring dangerous and whimsical sea life, gargantuan deities, and more! Let's dive in, shall we? The Story Splash down into the water plane of Nauctis , an oceanic world. The gorgeous aquatic plane is a vast sea where there are no true landmasses…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/nauctis-the-sunken-realm-first-look/"
+        }
+      ]
+    },
+    {
       "title": "The Best Card at Each Mana Value in 2026",
       "url": "https://edhrec.com/articles/the-best-card-at-each-mana-value-in-2026/",
       "source": "EDHREC",
@@ -207,36 +237,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor/"
-        }
-      ]
-    },
-    {
-      "title": "T'Pring, Never Parted | Deathtouch Meets Blink in Simic",
-      "url": "https://edhrec.com/articles/tpring-never-parted/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-17T11:30:48Z",
-      "summary": "Ciel builds T'Pring, Never Parted as a Simic deck that pairs deathtouch with blink, turning every fight into removal and fresh cards. The post T'Pring, Never Parted | Deathtouch Meets Blink in Simic appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/tpring-never-parted/"
-        }
-      ]
-    },
-    {
-      "title": "Mercadian Masques and Invasion | The Block Era",
-      "url": "https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-17T11:30:06Z",
-      "summary": "Ezra goes back further, to the Masques and Invasion Standard era of 2001, and checks which of its cards still show up in Commander decks today. The post Mercadian Masques and Invasion | The Block Era appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era/"
         }
       ]
     }
@@ -466,5 +466,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-17T22:38:13Z"
+  "generated_at": "2026-12-18T01:29:27Z"
 }
