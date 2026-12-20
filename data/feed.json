@@ -46,32 +46,32 @@
       ]
     },
     {
-      "title": "Cruel Calculation Mill",
-      "url": "https://www.youtube.com/watch?v=6hHEJXGE9Lo",
+      "title": "Richard Has NEVER Drafted Powered Cube… So We Made Him | Backseat Drafting",
+      "url": "https://www.youtube.com/watch?v=8yOCJXuCtYk",
       "source": "MTGGoldfish",
       "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-19T16:00:08Z",
+      "published": "2026-12-20T16:00:03Z",
       "summary": "",
       "kind": "video",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=6hHEJXGE9Lo"
+          "url": "https://www.youtube.com/watch?v=8yOCJXuCtYk"
         }
       ]
     },
     {
-      "title": "Single Scoop: Cruel Calculation Mill",
-      "url": "https://www.mtggoldfish.com/articles/single-scoop-cruel-calculation-mill",
+      "title": "Richard Has NEVER Drafted Powered Cube… So We Made Him | Backseat Drafting",
+      "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting",
       "source": "MTGGoldfish",
       "source_id": "mtggoldfish",
-      "published": "2026-12-19T16:00:02Z",
-      "summary": "Mill got quite the cruel card advantage!",
+      "published": "2026-12-20T16:00:01Z",
+      "summary": "There's a first time for everything! What could possibly go wrong?",
       "kind": "article",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/single-scoop-cruel-calculation-mill"
+          "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting"
         }
       ]
     },
@@ -196,6 +196,36 @@
       ]
     },
     {
+      "title": "Cruel Calculation Mill",
+      "url": "https://www.youtube.com/watch?v=6hHEJXGE9Lo",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-19T16:00:08Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=6hHEJXGE9Lo"
+        }
+      ]
+    },
+    {
+      "title": "Single Scoop: Cruel Calculation Mill",
+      "url": "https://www.mtggoldfish.com/articles/single-scoop-cruel-calculation-mill",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-19T16:00:02Z",
+      "summary": "Mill got quite the cruel card advantage!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/single-scoop-cruel-calculation-mill"
+        }
+      ]
+    },
+    {
       "title": "Teaching Richard About Powered Cube",
       "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c",
       "source": "MTGGoldfish",
@@ -207,36 +237,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c"
-        }
-      ]
-    },
-    {
-      "title": "These Decks Should Be Illegal | Commander Clash S20 E31",
-      "url": "https://www.mtggoldfish.com/articles/these-decks-should-be-illegal-commander-clash-s20-e31",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-18T16:00:12Z",
-      "summary": "We bring our nastiest decks this week!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/these-decks-should-be-illegal-commander-clash-s20-e31"
-        }
-      ]
-    },
-    {
-      "title": "Standard but Colors Are Banned",
-      "url": "https://www.youtube.com/watch?v=SDfrlBqytRs",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-18T16:00:08Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=SDfrlBqytRs"
         }
       ]
     }
@@ -466,5 +466,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-20T12:09:42Z"
+  "generated_at": "2026-12-20T18:20:30Z"
 }
