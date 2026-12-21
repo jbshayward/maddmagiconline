@@ -46,6 +46,21 @@
       ]
     },
     {
+      "title": "Weekly Update (Dec 20): These Decks Should be Illegal...",
+      "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-20-these-decks-should-be-illegal",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-21T04:00:04Z",
+      "summary": "This week in MTG news: These Decks Should be Illegal....",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-20-these-decks-should-be-illegal"
+        }
+      ]
+    },
+    {
       "title": "Commander Overperformers: Cards That Are Better Than They Look",
       "url": "https://www.youtube.com/watch?v=mbDvO3QC0us",
       "source": "Nitpicking Nerds",
@@ -72,21 +87,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.youtube.com/watch?v=8yOCJXuCtYk"
-        }
-      ]
-    },
-    {
-      "title": "Richard Has NEVER Drafted Powered Cube… So We Made Him | Backseat Drafting",
-      "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-20T16:00:01Z",
-      "summary": "There's a first time for everything! What could possibly go wrong?",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting"
         }
       ]
     },
@@ -196,6 +196,21 @@
       ]
     },
     {
+      "title": "Richard Has NEVER Drafted Powered Cube… So We Made Him | Backseat Drafting",
+      "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-20T16:00:01Z",
+      "summary": "There's a first time for everything! What could possibly go wrong?",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/richard-has-never-drafted-powered-cube-so-we-made-him-backseat-drafting"
+        }
+      ]
+    },
+    {
       "title": "Cruel Calculation Mill",
       "url": "https://www.youtube.com/watch?v=6hHEJXGE9Lo",
       "source": "MTGGoldfish",
@@ -222,21 +237,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/single-scoop-cruel-calculation-mill"
-        }
-      ]
-    },
-    {
-      "title": "Teaching Richard About Powered Cube",
-      "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-18T18:56:08Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=5VyUEpu9A8c"
         }
       ]
     }
@@ -406,15 +406,15 @@
     {
       "id": "nitpicking-nerds",
       "name": "Nitpicking Nerds",
-      "ok": true,
-      "detail": "12 items",
+      "ok": false,
+      "detail": "HTTP Error 503: Service Unavailable",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "id": "rhystic-studies",
       "name": "Rhystic Studies",
-      "ok": true,
-      "detail": "12 items",
+      "ok": false,
+      "detail": "HTTP Error 503: Service Unavailable",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
@@ -427,8 +427,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": true,
-      "detail": "12 items",
+      "ok": false,
+      "detail": "HTTP Error 503: Service Unavailable",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -466,5 +466,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-20T22:37:20Z"
+  "generated_at": "2026-12-21T06:37:11Z"
 }
