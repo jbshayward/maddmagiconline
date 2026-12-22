@@ -1,21 +1,6 @@
 {
   "news": [
     {
-      "title": "Secret Lair Announces: Doomsdrop",
-      "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
-      "source": "Wizards of the Coast",
-      "source_id": "wizards-news",
-      "published": "2026-12-14T17:00:00Z",
-      "summary": "Doctor Victor von Doom, ruler of Latveria, sorcerer of great renown, and greatest opposition to the dastardly Reed Richards, headlines Doomsdrop, arriving December 16, 2026!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Wizards of the Coast",
-          "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop"
-        }
-      ]
-    },
-    {
       "title": "Commander Brackets Beta Update – December 14, 2026",
       "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
       "source": "Wizards of the Coast",
@@ -46,6 +31,66 @@
       ]
     },
     {
+      "title": "Mono Mono-Green | Extra Turns 79 | Magic: the Gathering Commander Gameplay EDH MTG",
+      "url": "https://www.youtube.com/watch?v=6lZrlK4qpbs",
+      "source": "The Command Zone",
+      "source_id": "command-zone-youtube",
+      "published": "2026-12-22T19:00:02Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "The Command Zone",
+          "url": "https://www.youtube.com/watch?v=6lZrlK4qpbs"
+        }
+      ]
+    },
+    {
+      "title": "Mono Mono-Green | Extra Turns 79",
+      "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU9917702817.mp3",
+      "source": "Game Knights",
+      "source_id": "game-knights",
+      "published": "2026-12-22T19:00:00Z",
+      "summary": "It’s time for our biggest, stompiest pod yet, because this exciting new Extra Turns is lean, mean, and mono-green! Special guests Sofia (AKA Xumiiz) and Jesse Robkin join Rachel and Jamie for an epic ramp-fueled romp. Whose creatures will loom largest in a world where only the strongest survive? Watch and find out! It’s Kosei vs. Greensleeves vs. Dreadmaw…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Game Knights",
+          "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU9917702817.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Jace, Pioneer Sculptor",
+      "url": "https://www.youtube.com/watch?v=BPm_2VkC0LY",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-22T16:02:41Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=BPm_2VkC0LY"
+        }
+      ]
+    },
+    {
+      "title": "Single Scoop: Jace, Pioneer Sculptor",
+      "url": "https://www.mtggoldfish.com/articles/single-scoop-jace-pioneer-sculptor",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-22T16:02:35Z",
+      "summary": "Azorius Control exists in Pioneer but it's always more fun with more Jaces like the Reality Sculptor!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/single-scoop-jace-pioneer-sculptor"
+        }
+      ]
+    },
+    {
       "title": "Sarek, Federation Ambassador | $100 Budget Deck Tech",
       "url": "https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech/",
       "source": "EDHREC",
@@ -57,36 +102,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/sarek-federation-ambassador-100-budget-deck-tech/"
-        }
-      ]
-    },
-    {
-      "title": "Podcast 619: We Rank Ever Magic Set of 2026",
-      "url": "https://www.mtggoldfish.com/articles/podcast-619-we-rank-ever-magic-set-of-2026",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-22T00:15:02Z",
-      "summary": "The crew ranks all seven sets of a crazy year in Magic!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/podcast-619-we-rank-ever-magic-set-of-2026"
-        }
-      ]
-    },
-    {
-      "title": "The Best Commander Cards of 2026 | The Zoney Awards | The Command Zone 782 | Magic Gathering MTG EDH",
-      "url": "https://www.youtube.com/watch?v=wuMBNsAZpw8",
-      "source": "The Command Zone",
-      "source_id": "command-zone-youtube",
-      "published": "2026-12-21T19:00:32Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "The Command Zone",
-          "url": "https://www.youtube.com/watch?v=wuMBNsAZpw8"
         }
       ]
     },
@@ -117,21 +132,6 @@
         {
           "label": "Tolarian Community College",
           "url": "https://www.youtube.com/watch?v=VbbU0gYT8Ec"
-        }
-      ]
-    },
-    {
-      "title": "Mono-Blue Tempo (2018) vs. Esper Raffine (2022) | Best Standard Deck Ever Top 32",
-      "url": "https://www.youtube.com/watch?v=jkYa5Cxfln8",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-21T16:00:06Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=jkYa5Cxfln8"
         }
       ]
     },
@@ -196,6 +196,21 @@
       ]
     },
     {
+      "title": "Commander Clash Podcast 282: Instant Speed in Commander",
+      "url": "https://www.mtggoldfish.com/articles/commander-clash-podcast-282-instant-speed-in-commander",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-22T16:00:04Z",
+      "summary": "When should you hold up mana in Commander, and when should you just tap out? This week, we break down the art of playing at instant speed...",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/commander-clash-podcast-282-instant-speed-in-commander"
+        }
+      ]
+    },
+    {
       "title": "More Cards for Commander You May Have Missed in 2026",
       "url": "https://edhrec.com/articles/more-cards-for-commander-you-may-have-missed-in-2026/",
       "source": "EDHREC",
@@ -222,21 +237,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/the-five-best-cedh-cards-of-2026/"
-        }
-      ]
-    },
-    {
-      "title": "The Best Bulk of 2026 for Commander",
-      "url": "https://edhrec.com/articles/the-best-bulk-of-2026-for-commander/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-22T11:30:00Z",
-      "summary": "Tyler rounds up 51 of the best commons and uncommons of 2026 for his year-end Bulk Up, from Test of Conviction to Lessons from Life. The post The Best Bulk of 2026 for Commander appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/the-best-bulk-of-2026-for-commander/"
         }
       ]
     }
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-22T13:56:51Z"
+  "generated_at": "2026-12-22T20:25:44Z"
 }
