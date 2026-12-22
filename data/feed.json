@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "10 Best Mechanically Unique Secret Lair Cards So Far",
+      "url": "https://blog.cardkingdom.com/10-best-mechanically-unique-secret-lair-cards-so-far/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-22T21:19:12Z",
+      "summary": "Secret Lair Drop products have so far featured 85 mechanically unique cards, with 49 of those cards yet to see any reprints – and of those reprints, few have been meaningful. So, which of these cards should you be on the lookout for? Which are worth tracking down? Here are the best ones, in our humble opinion, of course. 10. THE FOURTEENTH DOCTOR The…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/10-best-mechanically-unique-secret-lair-cards-so-far/"
+        }
+      ]
+    },
+    {
       "title": "Mono Mono-Green | Extra Turns 79 | Magic: the Gathering Commander Gameplay EDH MTG",
       "url": "https://www.youtube.com/watch?v=6lZrlK4qpbs",
       "source": "The Command Zone",
@@ -136,21 +151,6 @@
       ]
     },
     {
-      "title": "Ranking the Limited Formats of 2026",
-      "url": "https://blog.cardkingdom.com/ranking-the-limited-formats-of-2026/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-21T16:00:00Z",
-      "summary": "2026 is coming to an end, and as we shift the calendar to 2027, it’s a good time to take a look back at this year’s Limited formats. It’s no secret that we had the most Standard-legal sets ever released this year, with seven in total. That also means this year had a lot to offer in terms of Limited formats, and I think we even saw one of the best Limited…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/ranking-the-limited-formats-of-2026/"
-        }
-      ]
-    },
-    {
       "title": "Commander Overperformers: Cards That Are Better Than They Look",
       "url": "https://www.youtube.com/watch?v=mbDvO3QC0us",
       "source": "Nitpicking Nerds",
@@ -181,17 +181,17 @@
       ]
     },
     {
-      "title": "Card Kingdom's Best Selling Battles in 2026 #magicthegatheringshorts #mtg #magicthegathering",
-      "url": "https://www.youtube.com/shorts/9NAbI210yeY",
+      "title": "Card Kingdom's Best Selling Creatures in 2026 #magicthegatheringshorts #mtg #magicthegathering",
+      "url": "https://www.youtube.com/shorts/E3beN7r5BXM",
       "source": "Card Kingdom",
       "source_id": "card-kingdom-youtube",
-      "published": "2026-12-21T19:45:37Z",
+      "published": "2026-12-22T21:00:27Z",
       "summary": "",
       "kind": "video",
       "links": [
         {
           "label": "Card Kingdom",
-          "url": "https://www.youtube.com/shorts/9NAbI210yeY"
+          "url": "https://www.youtube.com/shorts/E3beN7r5BXM"
         }
       ]
     },
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-22T20:25:44Z"
+  "generated_at": "2026-12-22T22:38:13Z"
 }
