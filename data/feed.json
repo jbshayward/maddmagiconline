@@ -31,6 +31,51 @@
       ]
     },
     {
+      "title": "Magic: The Gathering's Worst Mistakes of 2026",
+      "url": "https://www.youtube.com/watch?v=Yap8QYEQ7tw",
+      "source": "Tolarian Community College",
+      "source_id": "tolarian",
+      "published": "2026-12-23T16:51:40Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Tolarian Community College",
+          "url": "https://www.youtube.com/watch?v=Yap8QYEQ7tw"
+        }
+      ]
+    },
+    {
+      "title": "FBLTHP | Against the Odds",
+      "url": "https://www.youtube.com/watch?v=fMryf0b23ic",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-23T16:00:17Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=fMryf0b23ic"
+        }
+      ]
+    },
+    {
+      "title": "Against the Odds: FBLTHP (Standard)",
+      "url": "https://www.mtggoldfish.com/articles/against-the-odds-fblthp-standard",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-23T16:00:10Z",
+      "summary": "Today we're heading to Standard to try to win with our new FBLTHP, Impossibly Lost in a deck with literally zero rares or mythics!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/against-the-odds-fblthp-standard"
+        }
+      ]
+    },
+    {
       "title": "A Statistical Look at a Year in Commander: 2026, part 1",
       "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1/",
       "source": "EDHREC",
@@ -91,36 +136,6 @@
       ]
     },
     {
-      "title": "Jace, Pioneer Sculptor",
-      "url": "https://www.youtube.com/watch?v=BPm_2VkC0LY",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-22T16:02:41Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=BPm_2VkC0LY"
-        }
-      ]
-    },
-    {
-      "title": "Single Scoop: Jace, Pioneer Sculptor",
-      "url": "https://www.mtggoldfish.com/articles/single-scoop-jace-pioneer-sculptor",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-22T16:02:35Z",
-      "summary": "Azorius Control exists in Pioneer but it's always more fun with more Jaces like the Reality Sculptor!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/single-scoop-jace-pioneer-sculptor"
-        }
-      ]
-    },
-    {
       "title": "The Best Commander Cards of 2026 | The Zoney Awards | 782",
       "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU4268317144.mp3?updated=1730838124",
       "source": "The Command Zone",
@@ -132,21 +147,6 @@
         {
           "label": "The Command Zone",
           "url": "https://pdst.fm/e/mgln.ai/e/135/verifi.podscribe.com/rss/p/swap.fm/track/i7NUCPwi3tJP053nG6mP/traffic.megaphone.fm/STU4268317144.mp3?updated=1730838124"
-        }
-      ]
-    },
-    {
-      "title": "The Best Things To Happen In Magic: The Gathering This Year | 2026 |",
-      "url": "https://www.youtube.com/watch?v=VbbU0gYT8Ec",
-      "source": "Tolarian Community College",
-      "source_id": "tolarian",
-      "published": "2026-12-21T17:22:33Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Tolarian Community College",
-          "url": "https://www.youtube.com/watch?v=VbbU0gYT8Ec"
         }
       ]
     },
@@ -196,6 +196,36 @@
       ]
     },
     {
+      "title": "Ranking All Commander Decks from 2026",
+      "url": "https://www.mtggoldfish.com/articles/ranking-all-commander-decks-from-2026",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-23T16:00:01Z",
+      "summary": "What's the best Commander deck from 2026? Tomer reviews and ranks each one to find out!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/ranking-all-commander-decks-from-2026"
+        }
+      ]
+    },
+    {
+      "title": "This Week in Legacy: 2026 Legacy Retrospect",
+      "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-2026-legacy-retrospect",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-23T16:00:01Z",
+      "summary": "Joe Dyer looks back at the 2026 that was for Legacy.",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-2026-legacy-retrospect"
+        }
+      ]
+    },
+    {
       "title": "Elim Garak, Simple Tailor | Mono-Black Group Slug Deck",
       "url": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck/",
       "source": "EDHREC",
@@ -207,36 +237,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck/"
-        }
-      ]
-    },
-    {
-      "title": "Ranking the Best Combo Cards from 2026 | Wombo Combo",
-      "url": "https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-23T11:30:18Z",
-      "summary": "Ethan closes out 2026 for Wombo Combo by ranking the year's new cards with the most Commander Spellbook combos, from Lorwyn to Star Trek. The post Ranking the Best Combo Cards from 2026 | Wombo Combo appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/ranking-the-best-combo-cards-from-2026-wombo-combo/"
-        }
-      ]
-    },
-    {
-      "title": "Am I the Bolas? - A Long One",
-      "url": "https://edhrec.com/articles/am-i-the-bolas-a-long-one/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-23T11:30:17Z",
-      "summary": "One player has issue with two other players at the table even before the game starts. What's the best way to handle the situation? The post Am I the Bolas? - A Long One appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/am-i-the-bolas-a-long-one/"
         }
       ]
     }
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-23T13:43:50Z"
+  "generated_at": "2026-12-23T19:58:04Z"
 }
