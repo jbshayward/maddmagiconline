@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "Our Best and Worst Buys of 2026",
+      "url": "https://www.youtube.com/watch?v=3UkXClJU2iU",
+      "source": "Nitpicking Nerds",
+      "source_id": "nitpicking-nerds",
+      "published": "2026-12-23T21:05:22Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Nitpicking Nerds",
+          "url": "https://www.youtube.com/watch?v=3UkXClJU2iU"
+        }
+      ]
+    },
+    {
       "title": "Magic: The Gathering's Worst Mistakes of 2026",
       "url": "https://www.youtube.com/watch?v=Yap8QYEQ7tw",
       "source": "Tolarian Community College",
@@ -151,21 +166,6 @@
       ]
     },
     {
-      "title": "Commander Overperformers: Cards That Are Better Than They Look",
-      "url": "https://www.youtube.com/watch?v=mbDvO3QC0us",
-      "source": "Nitpicking Nerds",
-      "source_id": "nitpicking-nerds",
-      "published": "2026-12-20T21:00:23Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Nitpicking Nerds",
-          "url": "https://www.youtube.com/watch?v=mbDvO3QC0us"
-        }
-      ]
-    },
-    {
       "title": "WeeklyMTG | Commander Format Update - December 2026",
       "url": "https://www.youtube.com/watch?v=9AcrtPurq3k",
       "source": "Magic: The Gathering",
@@ -181,17 +181,17 @@
       ]
     },
     {
-      "title": "Card Kingdom's Best Selling Creatures in 2026 #magicthegatheringshorts #mtg #magicthegathering",
-      "url": "https://www.youtube.com/shorts/E3beN7r5BXM",
+      "title": "Card Kingdom's Best Selling Enchantments in 2026 #magicthegatheringshorts #mtg #magicthegathering",
+      "url": "https://www.youtube.com/shorts/b8nRnLe8_Lc",
       "source": "Card Kingdom",
       "source_id": "card-kingdom-youtube",
-      "published": "2026-12-22T21:00:27Z",
+      "published": "2026-12-23T21:45:22Z",
       "summary": "",
       "kind": "video",
       "links": [
         {
           "label": "Card Kingdom",
-          "url": "https://www.youtube.com/shorts/E3beN7r5BXM"
+          "url": "https://www.youtube.com/shorts/b8nRnLe8_Lc"
         }
       ]
     },
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-23T19:58:04Z"
+  "generated_at": "2026-12-23T22:38:38Z"
 }
