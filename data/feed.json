@@ -31,7 +31,22 @@
       ]
     },
     {
-      "title": "Our Best and Worst Buys of 2026",
+      "title": "10 New Year's Resolutions for Commander Players",
+      "url": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-24T11:30:41Z",
+      "summary": "| Art by Zoltan Boros At the end of every year, people all over the world write down goals that they want to achieve in the coming year or things they want to improve on. These New Year's resolutions serve as extra motivation to make personal improvements. A more cynical person might say that if […] The post 10 New Year's Resolutions for Commander Players…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players/"
+        }
+      ]
+    },
+    {
+      "title": "We each spent $250 on MTG - Who made more money?",
       "url": "https://www.youtube.com/watch?v=3UkXClJU2iU",
       "source": "Nitpicking Nerds",
       "source_id": "nitpicking-nerds",
@@ -87,21 +102,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/against-the-odds-fblthp-standard"
-        }
-      ]
-    },
-    {
-      "title": "A Statistical Look at a Year in Commander: 2026, part 1",
-      "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-23T11:30:45Z",
-      "summary": "Fancy some data analysis? Arnaud and Julia crunch EDHREC's 2026 data to dig into the commanders and sets that soared in 2026. The post A Statistical Look at a Year in Commander: 2026, part 1 appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-1/"
         }
       ]
     },
@@ -196,47 +196,47 @@
       ]
     },
     {
-      "title": "Ranking All Commander Decks from 2026",
-      "url": "https://www.mtggoldfish.com/articles/ranking-all-commander-decks-from-2026",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-23T16:00:01Z",
-      "summary": "What's the best Commander deck from 2026? Tomer reviews and ranks each one to find out!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/ranking-all-commander-decks-from-2026"
-        }
-      ]
-    },
-    {
-      "title": "This Week in Legacy: 2026 Legacy Retrospect",
-      "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-2026-legacy-retrospect",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-23T16:00:01Z",
-      "summary": "Joe Dyer looks back at the 2026 that was for Legacy.",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/this-week-in-legacy-2026-legacy-retrospect"
-        }
-      ]
-    },
-    {
-      "title": "Elim Garak, Simple Tailor | Mono-Black Group Slug Deck",
-      "url": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck/",
+      "title": "A Statistical Look at a Year in Commander: 2026, part 2",
+      "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2/",
       "source": "EDHREC",
       "source_id": "edhrec",
-      "published": "2026-12-23T11:30:22Z",
-      "summary": "Landon builds a mono-black Group Slug deck around Elim Garak, Simple Tailor, turning every modal spell into a two-life drain. The post Elim Garak, Simple Tailor | Mono-Black Group Slug Deck appeared first on EDHREC .",
+      "published": "2026-12-24T11:30:38Z",
+      "summary": "In part 2 of a 2026 data review, Arnaud and Julia track which cards in the 99 surged this year and the new commanders that drove each spike. The post A Statistical Look at a Year in Commander: 2026, part 2 appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
           "label": "EDHREC",
-          "url": "https://edhrec.com/articles/elim-garak-simple-tailor-mono-black-group-slug-deck/"
+          "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2/"
+        }
+      ]
+    },
+    {
+      "title": "2026 Brewing Hits and Misses",
+      "url": "https://edhrec.com/articles/2026-brewing-hits-and-misses/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-24T11:30:29Z",
+      "summary": "Dana looks back on a dozen Commander decks brewed in 2026: the six worth keeping, the six that missed the cut, and his reasonings why. The post 2026 Brewing Hits and Misses appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/2026-brewing-hits-and-misses/"
+        }
+      ]
+    },
+    {
+      "title": "Building Izzet Mission in Commander",
+      "url": "https://edhrec.com/articles/building-izzet-mission-in-commander/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-24T11:30:18Z",
+      "summary": "Izzet control is the name of the game today as Kara ports Izzet Mission into Commander. How does it end up? Read to find out! The post Building Izzet Mission in Commander appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/building-izzet-mission-in-commander/"
         }
       ]
     }
@@ -380,8 +380,8 @@
     {
       "id": "mtggoldfish-youtube",
       "name": "MTGGoldfish",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
@@ -394,8 +394,8 @@
     {
       "id": "command-zone-youtube",
       "name": "The Command Zone",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
     },
     {
@@ -408,22 +408,22 @@
     {
       "id": "tolarian",
       "name": "Tolarian Community College",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
     },
     {
       "id": "nitpicking-nerds",
       "name": "Nitpicking Nerds",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "id": "rhystic-studies",
       "name": "Rhystic Studies",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
@@ -436,8 +436,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -450,8 +450,8 @@
     {
       "id": "magic-youtube",
       "name": "Magic: The Gathering",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZGymAvfP97qJabgqUkz4A"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-24T02:35:55Z"
+  "generated_at": "2026-12-24T13:48:46Z"
 }
