@@ -31,12 +31,57 @@
       ]
     },
     {
+      "title": "Grixis is So Back and Hates Your Lands",
+      "url": "https://www.youtube.com/watch?v=lnPp0i-BKWw",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-24T16:00:08Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=lnPp0i-BKWw"
+        }
+      ]
+    },
+    {
+      "title": "Single Scoop: Grixis is So Back and Hates Your Lands",
+      "url": "https://www.mtggoldfish.com/articles/single-scoop-grixis-is-so-back-and-hates-your-lands",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-24T16:00:01Z",
+      "summary": "GRIXIS IS COMING FOR YOUR LANDS",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/single-scoop-grixis-is-so-back-and-hates-your-lands"
+        }
+      ]
+    },
+    {
+      "title": "Huge Commander Overhaul Updates Brackets, Banlist, and Game Changers",
+      "url": "https://blog.cardkingdom.com/huge-commander-overhaul-updates-brackets-banlist-and-game-changers/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-24T16:00:00Z",
+      "summary": "Wizards of the Coast have reset the Commander metagame once again, this week announcing extensive revisions to its banlist, Game Changer list, and bracket system. The news was broken on December 15th in a pair of lengthy posts made by Gavin Verhey as spokesperson for the Commander Format Panel. Together these posts comprise an exhaustive overview of the…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/huge-commander-overhaul-updates-brackets-banlist-and-game-changers/"
+        }
+      ]
+    },
+    {
       "title": "10 New Year's Resolutions for Commander Players",
       "url": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players/",
       "source": "EDHREC",
       "source_id": "edhrec",
       "published": "2026-12-24T11:30:41Z",
-      "summary": "| Art by Zoltan Boros At the end of every year, people all over the world write down goals that they want to achieve in the coming year or things they want to improve on. These New Year's resolutions serve as extra motivation to make personal improvements. A more cynical person might say that if […] The post 10 New Year's Resolutions for Commander Players…",
+      "summary": "Levi offers ten New Year's resolutions for Commander players in 2027, from setting a Magic budget to building a deck for every Bracket. The post 10 New Year's Resolutions for Commander Players appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
@@ -46,7 +91,7 @@
       ]
     },
     {
-      "title": "We each spent $250 on MTG - Who made more money?",
+      "title": "How good were our 2026 MTG specs?",
       "url": "https://www.youtube.com/watch?v=3UkXClJU2iU",
       "source": "Nitpicking Nerds",
       "source_id": "nitpicking-nerds",
@@ -72,51 +117,6 @@
         {
           "label": "Tolarian Community College",
           "url": "https://www.youtube.com/watch?v=Yap8QYEQ7tw"
-        }
-      ]
-    },
-    {
-      "title": "FBLTHP | Against the Odds",
-      "url": "https://www.youtube.com/watch?v=fMryf0b23ic",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-23T16:00:17Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=fMryf0b23ic"
-        }
-      ]
-    },
-    {
-      "title": "Against the Odds: FBLTHP (Standard)",
-      "url": "https://www.mtggoldfish.com/articles/against-the-odds-fblthp-standard",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-23T16:00:10Z",
-      "summary": "Today we're heading to Standard to try to win with our new FBLTHP, Impossibly Lost in a deck with literally zero rares or mythics!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/against-the-odds-fblthp-standard"
-        }
-      ]
-    },
-    {
-      "title": "10 Best Mechanically Unique Secret Lair Cards So Far",
-      "url": "https://blog.cardkingdom.com/10-best-mechanically-unique-secret-lair-cards-so-far/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-22T21:19:12Z",
-      "summary": "Secret Lair Drop products have so far featured 85 mechanically unique cards, with 49 of those cards yet to see any reprints – and of those reprints, few have been meaningful. So, which of these cards should you be on the lookout for? Which are worth tracking down? Here are the best ones, in our humble opinion, of course. 10. THE FOURTEENTH DOCTOR The…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/10-best-mechanically-unique-secret-lair-cards-so-far/"
         }
       ]
     },
@@ -196,6 +196,21 @@
       ]
     },
     {
+      "title": "Vintage 101: A Look Back at 2026",
+      "url": "https://www.mtggoldfish.com/articles/vintage-101-a-look-back-at-2026",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-24T16:00:01Z",
+      "summary": "Joe Dyer looks back at Vintage in 2026!",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/vintage-101-a-look-back-at-2026"
+        }
+      ]
+    },
+    {
       "title": "A Statistical Look at a Year in Commander: 2026, part 2",
       "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2/",
       "source": "EDHREC",
@@ -222,21 +237,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/2026-brewing-hits-and-misses/"
-        }
-      ]
-    },
-    {
-      "title": "Building Izzet Mission in Commander",
-      "url": "https://edhrec.com/articles/building-izzet-mission-in-commander/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-24T11:30:18Z",
-      "summary": "Izzet control is the name of the game today as Kara ports Izzet Mission into Commander. How does it end up? Read to find out! The post Building Izzet Mission in Commander appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/building-izzet-mission-in-commander/"
         }
       ]
     }
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-24T13:48:46Z"
+  "generated_at": "2026-12-24T19:58:23Z"
 }
