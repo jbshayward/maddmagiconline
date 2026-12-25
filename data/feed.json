@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "What Were the Hottest Cards in 2026? | Fire and Ice",
+      "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-25T11:30:43Z",
+      "summary": "Julia charts the 50 Commander cards whose inclusion rates grew the most in 2026, from shock land reprints to breakout new staples. The post What Were the Hottest Cards in 2026? | Fire and Ice appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/"
+        }
+      ]
+    },
+    {
       "title": "Grixis is So Back and Hates Your Lands",
       "url": "https://www.youtube.com/watch?v=lnPp0i-BKWw",
       "source": "MTGGoldfish",
@@ -72,21 +87,6 @@
         {
           "label": "Card Kingdom",
           "url": "https://blog.cardkingdom.com/huge-commander-overhaul-updates-brackets-banlist-and-game-changers/"
-        }
-      ]
-    },
-    {
-      "title": "10 New Year's Resolutions for Commander Players",
-      "url": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-24T11:30:41Z",
-      "summary": "Levi offers ten New Year's resolutions for Commander players in 2027, from setting a Magic budget to building a deck for every Bracket. The post 10 New Year's Resolutions for Commander Players appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/10-new-years-resolutions-for-commander-players/"
         }
       ]
     },
@@ -196,6 +196,36 @@
       ]
     },
     {
+      "title": "Building Alien Typal with Karolina Dean, Runaway",
+      "url": "https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-25T11:30:11Z",
+      "summary": "Jeremy builds Alien typal around Karolina Dean, Runaway, a five-color red commander who casts her spells from everywhere but the hand. The post Building Alien Typal with Karolina Dean, Runaway appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/building-alien-typal-with-karolina-dean-runaway/"
+        }
+      ]
+    },
+    {
+      "title": "Open Hostility | Precon Remastered",
+      "url": "https://edhrec.com/articles/open-hostility-precon-remastered/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-25T11:30:00Z",
+      "summary": "Owain remasters Commander 2016's Open Hostility, rebuilding Saskia the Unyielding into a four-color deck that hits two players at once. The post Open Hostility | Precon Remastered appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/open-hostility-precon-remastered/"
+        }
+      ]
+    },
+    {
       "title": "Vintage 101: A Look Back at 2026",
       "url": "https://www.mtggoldfish.com/articles/vintage-101-a-look-back-at-2026",
       "source": "MTGGoldfish",
@@ -207,36 +237,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/vintage-101-a-look-back-at-2026"
-        }
-      ]
-    },
-    {
-      "title": "A Statistical Look at a Year in Commander: 2026, part 2",
-      "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-24T11:30:38Z",
-      "summary": "In part 2 of a 2026 data review, Arnaud and Julia track which cards in the 99 surged this year and the new commanders that drove each spike. The post A Statistical Look at a Year in Commander: 2026, part 2 appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/a-statistical-look-at-a-year-in-commander-2026-part-2/"
-        }
-      ]
-    },
-    {
-      "title": "2026 Brewing Hits and Misses",
-      "url": "https://edhrec.com/articles/2026-brewing-hits-and-misses/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-24T11:30:29Z",
-      "summary": "Dana looks back on a dozen Commander decks brewed in 2026: the six worth keeping, the six that missed the cut, and his reasonings why. The post 2026 Brewing Hits and Misses appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/2026-brewing-hits-and-misses/"
         }
       ]
     }
@@ -380,8 +380,8 @@
     {
       "id": "mtggoldfish-youtube",
       "name": "MTGGoldfish",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
@@ -394,8 +394,8 @@
     {
       "id": "command-zone-youtube",
       "name": "The Command Zone",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
     },
     {
@@ -408,22 +408,22 @@
     {
       "id": "tolarian",
       "name": "Tolarian Community College",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
     },
     {
       "id": "nitpicking-nerds",
       "name": "Nitpicking Nerds",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "id": "rhystic-studies",
       "name": "Rhystic Studies",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
@@ -436,8 +436,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -450,8 +450,8 @@
     {
       "id": "magic-youtube",
       "name": "Magic: The Gathering",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZGymAvfP97qJabgqUkz4A"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-25T06:39:15Z"
+  "generated_at": "2026-12-25T13:41:27Z"
 }
