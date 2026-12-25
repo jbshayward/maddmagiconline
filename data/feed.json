@@ -345,8 +345,8 @@
     {
       "id": "wizards-products",
       "name": "Wizards of the Coast",
-      "ok": true,
-      "detail": "4 upcoming products",
+      "ok": false,
+      "detail": "IncompleteRead(927980 bytes read)",
       "url": "https://magic.wizards.com/en/news"
     },
     {
@@ -380,8 +380,8 @@
     {
       "id": "mtggoldfish-youtube",
       "name": "MTGGoldfish",
-      "ok": true,
-      "detail": "12 items",
+      "ok": false,
+      "detail": "HTTP Error 503: Service Unavailable",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
@@ -436,8 +436,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": true,
-      "detail": "12 items",
+      "ok": false,
+      "detail": "HTTP Error 503: Service Unavailable",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-24T19:58:23Z"
+  "generated_at": "2026-12-25T02:32:27Z"
 }
