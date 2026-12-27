@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "What’s Driving the Prices of Mystery Booster Commanders?",
+      "url": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/",
+      "source": "Card Kingdom",
+      "source_id": "card-kingdom",
+      "published": "2026-12-26T23:23:00Z",
+      "summary": "Mystery Booster: Commander Edition debuted at MagicCon Atlanta 2026 and the concurrent Festival in a Box package . The Commanders it features have a little bit of everything for every kind of Magic player – so why are the cards so expensive still? MYSTERY BOOSTER COMMANDER The main draw of Mystery Booster Commander is the new designs. Between the…",
+      "kind": "article",
+      "links": [
+        {
+          "label": "Card Kingdom",
+          "url": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/"
+        }
+      ]
+    },
+    {
       "title": "Opponents Hate To See This Tree on the Holidays",
       "url": "https://www.youtube.com/watch?v=b0Jj1FZxgoc",
       "source": "MTGGoldfish",
@@ -72,21 +87,6 @@
         {
           "label": "EDHREC",
           "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/"
-        }
-      ]
-    },
-    {
-      "title": "Huge Commander Overhaul Updates Brackets, Banlist, and Game Changers",
-      "url": "https://blog.cardkingdom.com/huge-commander-overhaul-updates-brackets-banlist-and-game-changers/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-24T16:00:00Z",
-      "summary": "Wizards of the Coast have reset the Commander metagame once again, this week announcing extensive revisions to its banlist, Game Changer list, and bracket system. The news was broken on December 15th in a pair of lengthy posts made by Gavin Verhey as spokesperson for the Commander Format Panel. Together these posts comprise an exhaustive overview of the…",
-      "kind": "article",
-      "links": [
-        {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/huge-commander-overhaul-updates-brackets-banlist-and-game-changers/"
         }
       ]
     },
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-26T18:51:01Z"
+  "generated_at": "2026-12-27T01:29:26Z"
 }
