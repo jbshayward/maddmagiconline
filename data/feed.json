@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "Ranking Every Card That Cheats Death",
+      "url": "https://edhrec.com/articles/ranking-every-card-that-cheats-death/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-28T11:30:30Z",
+      "summary": "Alejandro ranks the cards that keep you from losing the game, like Angel's Grace and Lich's Mastery, in a tier list for Commander. The post Ranking Every Card That Cheats Death appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/ranking-every-card-that-cheats-death/"
+        }
+      ]
+    },
+    {
       "title": "Weekly Update (Dec 27): Ranking All Commander Decks from 2026",
       "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-27-ranking-all-commander-decks-from-2026",
       "source": "MTGGoldfish",
@@ -72,21 +87,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.youtube.com/watch?v=b0Jj1FZxgoc"
-        }
-      ]
-    },
-    {
-      "title": "What Were the Hottest Cards in 2026? | Fire and Ice",
-      "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-25T11:30:43Z",
-      "summary": "Julia charts the 50 Commander cards whose inclusion rates grew the most in 2026, from shock land reprints to breakout new staples. The post What Were the Hottest Cards in 2026? | Fire and Ice appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/"
         }
       ]
     },
@@ -196,6 +196,36 @@
       ]
     },
     {
+      "title": "Griselbrand Is Back: Reacting to the Commander Update",
+      "url": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-28T11:30:23Z",
+      "summary": "Cas weighs the Griselbrand and Sylvan Primordial unbans, what's going on with Jeweled Lotus, and what the new Commander Brackets get right. The post Griselbrand Is Back: Reacting to the Commander Update appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update/"
+        }
+      ]
+    },
+    {
+      "title": "The Top 20 Most-Played Cards from 2026: Part 2",
+      "url": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-28T11:30:22Z",
+      "summary": "Nick finishes this two-parter with the ten most-played Commander cards printed from July to December 2026, led by The Hobbit and Reality Fracture. The post The Top 20 Most-Played Cards from 2026: Part 2 appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2/"
+        }
+      ]
+    },
+    {
       "title": "Single Scoop: Opponents Hate To See This Tree on the Holidays",
       "url": "https://www.mtggoldfish.com/articles/single-scoop-opponents-hate-to-see-this-tree-on-the-holidays",
       "source": "MTGGoldfish",
@@ -207,36 +237,6 @@
         {
           "label": "MTGGoldfish",
           "url": "https://www.mtggoldfish.com/articles/single-scoop-opponents-hate-to-see-this-tree-on-the-holidays"
-        }
-      ]
-    },
-    {
-      "title": "Our \"Friend\" Gifts Us Decks To Troll Us | Commander Clash S20 E32",
-      "url": "https://www.mtggoldfish.com/articles/our-friend-gifts-us-decks-to-troll-us-commander-clash-s20-e32",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-25T16:00:09Z",
-      "summary": "Seth trolls us with Commander \"gifts\" to make us suffer on the season finale episode! Happy holidays!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/our-friend-gifts-us-decks-to-troll-us-commander-clash-s20-e32"
-        }
-      ]
-    },
-    {
-      "title": "I Played Thousands of Games of Magic This Year. Here Are The Best!",
-      "url": "https://www.youtube.com/watch?v=22F9DiA-DVY",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-25T16:00:07Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=22F9DiA-DVY"
         }
       ]
     }
@@ -380,8 +380,8 @@
     {
       "id": "mtggoldfish-youtube",
       "name": "MTGGoldfish",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
@@ -394,8 +394,8 @@
     {
       "id": "command-zone-youtube",
       "name": "The Command Zone",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
     },
     {
@@ -408,22 +408,22 @@
     {
       "id": "tolarian",
       "name": "Tolarian Community College",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
     },
     {
       "id": "nitpicking-nerds",
       "name": "Nitpicking Nerds",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "id": "rhystic-studies",
       "name": "Rhystic Studies",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
@@ -436,8 +436,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -450,8 +450,8 @@
     {
       "id": "magic-youtube",
       "name": "Magic: The Gathering",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZGymAvfP97qJabgqUkz4A"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-28T06:37:00Z"
+  "generated_at": "2026-12-28T14:39:38Z"
 }
