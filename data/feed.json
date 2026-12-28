@@ -31,6 +31,51 @@
       ]
     },
     {
+      "title": "Nauctis: The Sunken Realm | Dive into Nauctis with The Magic Story Podcast",
+      "url": "https://www.youtube.com/watch?v=vZZVWL1CooI",
+      "source": "Magic: The Gathering",
+      "source_id": "magic-youtube",
+      "published": "2026-12-28T16:00:35Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "Magic: The Gathering",
+          "url": "https://www.youtube.com/watch?v=vZZVWL1CooI"
+        }
+      ]
+    },
+    {
+      "title": "Channel Fireball (1995) vs. Mono-Black Necro (1996) | Best Standard Deck Ever Top 32",
+      "url": "https://www.youtube.com/watch?v=c_WThunOnDI",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish-youtube",
+      "published": "2026-12-28T16:00:03Z",
+      "summary": "",
+      "kind": "video",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.youtube.com/watch?v=c_WThunOnDI"
+        }
+      ]
+    },
+    {
+      "title": "Channel Fireball (1995) vs. Mono-Black Necro (1996) | Best Standard Deck Ever Top 32",
+      "url": "https://www.mtggoldfish.com/articles/channel-fireball-1995-vs-mono-black-necro-1996-best-standard-deck-ever-top-32",
+      "source": "MTGGoldfish",
+      "source_id": "mtggoldfish",
+      "published": "2026-12-28T16:00:01Z",
+      "summary": "Today we're heading back to the earliest days of Magic with Magic's OG combo deck Channel Fireball from 1995 taking on the infamous Mono-Black Necro deck from 1996.",
+      "kind": "article",
+      "links": [
+        {
+          "label": "MTGGoldfish",
+          "url": "https://www.mtggoldfish.com/articles/channel-fireball-1995-vs-mono-black-necro-1996-best-standard-deck-ever-top-32"
+        }
+      ]
+    },
+    {
       "title": "Ranking Every Card That Cheats Death",
       "url": "https://edhrec.com/articles/ranking-every-card-that-cheats-death/",
       "source": "EDHREC",
@@ -46,21 +91,6 @@
       ]
     },
     {
-      "title": "Weekly Update (Dec 27): Ranking All Commander Decks from 2026",
-      "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-27-ranking-all-commander-decks-from-2026",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-28T04:00:02Z",
-      "summary": "This week in MTG news: Ranking All Commander Decks from 2026.",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-27-ranking-all-commander-decks-from-2026"
-        }
-      ]
-    },
-    {
       "title": "What’s Driving the Prices of Mystery Booster Commanders?",
       "url": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/",
       "source": "Card Kingdom",
@@ -72,21 +102,6 @@
         {
           "label": "Card Kingdom",
           "url": "https://blog.cardkingdom.com/whats-driving-the-prices-of-mystery-booster-commanders/"
-        }
-      ]
-    },
-    {
-      "title": "Opponents Hate To See This Tree on the Holidays",
-      "url": "https://www.youtube.com/watch?v=b0Jj1FZxgoc",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish-youtube",
-      "published": "2026-12-26T16:00:07Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.youtube.com/watch?v=b0Jj1FZxgoc"
         }
       ]
     },
@@ -166,21 +181,6 @@
       ]
     },
     {
-      "title": "WeeklyMTG | Commander Format Update - December 2026",
-      "url": "https://www.youtube.com/watch?v=9AcrtPurq3k",
-      "source": "Magic: The Gathering",
-      "source_id": "magic-youtube",
-      "published": "2026-12-15T21:00:03Z",
-      "summary": "",
-      "kind": "video",
-      "links": [
-        {
-          "label": "Magic: The Gathering",
-          "url": "https://www.youtube.com/watch?v=9AcrtPurq3k"
-        }
-      ]
-    },
-    {
       "title": "Card Kingdom's Best Selling Enchantments in 2026 #magicthegatheringshorts #mtg #magicthegathering",
       "url": "https://www.youtube.com/shorts/b8nRnLe8_Lc",
       "source": "Card Kingdom",
@@ -226,17 +226,17 @@
       ]
     },
     {
-      "title": "Single Scoop: Opponents Hate To See This Tree on the Holidays",
-      "url": "https://www.mtggoldfish.com/articles/single-scoop-opponents-hate-to-see-this-tree-on-the-holidays",
+      "title": "Weekly Update (Dec 27): Ranking All Commander Decks from 2026",
+      "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-27-ranking-all-commander-decks-from-2026",
       "source": "MTGGoldfish",
       "source_id": "mtggoldfish",
-      "published": "2026-12-26T16:00:00Z",
-      "summary": "Its the holidays so naturally we had to bring a tree for our opponents to see...",
+      "published": "2026-12-28T04:00:02Z",
+      "summary": "This week in MTG news: Ranking All Commander Decks from 2026.",
       "kind": "article",
       "links": [
         {
           "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/single-scoop-opponents-hate-to-see-this-tree-on-the-holidays"
+          "url": "https://www.mtggoldfish.com/articles/weekly-update-dec-27-ranking-all-commander-decks-from-2026"
         }
       ]
     }
@@ -345,8 +345,8 @@
     {
       "id": "wizards-products",
       "name": "Wizards of the Coast",
-      "ok": true,
-      "detail": "4 upcoming products",
+      "ok": false,
+      "detail": "IncompleteRead(581816 bytes read)",
       "url": "https://magic.wizards.com/en/news"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-28T14:39:38Z"
+  "generated_at": "2026-12-28T16:32:19Z"
 }
