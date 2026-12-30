@@ -31,6 +31,21 @@
       ]
     },
     {
+      "title": "Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck",
+      "url": "https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-30T11:30:39Z",
+      "summary": "For this last Trim of the year, Arnaud tries to spin the wheel with Vaevictis Asmadi. Can you play roulette in Commander? Let's find out! The post Fireworks Everywhere with this Trimmed Vaevictis Asmadi, the Dire deck appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/fireworks-everywhere-with-this-trimmed-vaevictis-asmadi-the-dire-deck/"
+        }
+      ]
+    },
+    {
       "title": "Summoner's Grimoire Can Only Lead to Unfair Things",
       "url": "https://www.youtube.com/watch?v=7zQcHDA2kbQ",
       "source": "MTGGoldfish",
@@ -72,21 +87,6 @@
         {
           "label": "Card Kingdom",
           "url": "https://blog.cardkingdom.com/so-giada-cant-play-mox-amber-anymore/"
-        }
-      ]
-    },
-    {
-      "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
-      "url": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks/",
-      "source": "EDHREC",
-      "source_id": "edhrec",
-      "published": "2026-12-29T11:30:10Z",
-      "summary": "Tyler closes out The Lost Decks with a $45 budget Selesnya Lifegain build for Kwia Vigorbloom, the Reality Fracture Lotus maker. The post Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks appeared first on EDHREC .",
-      "kind": "article",
-      "links": [
-        {
-          "label": "EDHREC",
-          "url": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks/"
         }
       ]
     },
@@ -196,6 +196,21 @@
       ]
     },
     {
+      "title": "The Over/Under: A Review of Avatar Commanders",
+      "url": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-30T11:30:34Z",
+      "summary": "Kyle reviews his Avatar: The Last Airbender Over/Under picks a year later: which commanders garnered 1,200+ decks and which are forgotten. The post The Over/Under: A Review of Avatar Commanders appeared first on EDHREC .",
+      "kind": "article",
+      "links": [
+        {
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders/"
+        }
+      ]
+    },
+    {
       "title": "Commander Clash Podcast 284: The Best & Worst of 2026",
       "url": "https://www.mtggoldfish.com/articles/commander-clash-podcast-284-the-best-worst-of-2026",
       "source": "MTGGoldfish",
@@ -211,32 +226,17 @@
       ]
     },
     {
-      "title": "A Look at Nauctis: The Sunken Realm’s God Packs",
-      "url": "https://blog.cardkingdom.com/a-look-at-nauctis-the-sunken-realms-god-packs/",
-      "source": "Card Kingdom",
-      "source_id": "card-kingdom",
-      "published": "2026-12-28T21:12:34Z",
-      "summary": "Nauctis: The Sunken Realm is the first set of 2027, releasing on February 5th. While so far, we’ve only gotten a small glimpse of the cards in the set, Wizards of the Coast has made one really interesting announcement – Nauctis is going to have “god packs .” These are booster packs where instead of having lots of Commons and Uncommons and one or two Rares…",
+      "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
+      "url": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks/",
+      "source": "EDHREC",
+      "source_id": "edhrec",
+      "published": "2026-12-29T11:30:10Z",
+      "summary": "Tyler closes out The Lost Decks with a $45 budget Selesnya Lifegain build for Kwia Vigorbloom, the Reality Fracture Lotus maker. The post Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks appeared first on EDHREC .",
       "kind": "article",
       "links": [
         {
-          "label": "Card Kingdom",
-          "url": "https://blog.cardkingdom.com/a-look-at-nauctis-the-sunken-realms-god-packs/"
-        }
-      ]
-    },
-    {
-      "title": "Podcast 620: Grading Magic in 2026",
-      "url": "https://www.mtggoldfish.com/articles/podcast-620-grading-magic-in-2026",
-      "source": "MTGGoldfish",
-      "source_id": "mtggoldfish",
-      "published": "2026-12-28T20:13:57Z",
-      "summary": "The crew wraps up 2026 by giving Magic its report card!",
-      "kind": "article",
-      "links": [
-        {
-          "label": "MTGGoldfish",
-          "url": "https://www.mtggoldfish.com/articles/podcast-620-grading-magic-in-2026"
+          "label": "EDHREC",
+          "url": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks/"
         }
       ]
     }
@@ -380,8 +380,8 @@
     {
       "id": "mtggoldfish-youtube",
       "name": "MTGGoldfish",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZAZTSd0xnor7hJFmINIBIw"
     },
     {
@@ -394,8 +394,8 @@
     {
       "id": "command-zone-youtube",
       "name": "The Command Zone",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLsiaNUb42gRAP7ewbJ0ecQ"
     },
     {
@@ -408,22 +408,22 @@
     {
       "id": "tolarian",
       "name": "Tolarian Community College",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7-hR5EfgpM6oHfiGDkxfMA"
     },
     {
       "id": "nitpicking-nerds",
       "name": "Nitpicking Nerds",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh76d0-ff5eaN68V2OaoghA"
     },
     {
       "id": "rhystic-studies",
       "name": "Rhystic Studies",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8e0Sg8TmRRFJytjEGhmVTg"
     },
     {
@@ -436,8 +436,8 @@
     {
       "id": "card-kingdom-youtube",
       "name": "Card Kingdom",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV56e3gLpa5UbX4K9NWh6iQ"
     },
     {
@@ -450,8 +450,8 @@
     {
       "id": "magic-youtube",
       "name": "Magic: The Gathering",
-      "ok": false,
-      "detail": "HTTP Error 503: Service Unavailable",
+      "ok": true,
+      "detail": "12 items",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ZGymAvfP97qJabgqUkz4A"
     },
     {
@@ -475,5 +475,5 @@
       "detail": "Not configured. To pull new @MTGSecretLair posts the same day they are posted, add a repository secret named X_API_BEARER_TOKEN (an X API v2 bearer token with read access to public posts). The public Secret Lair store page is still checked, and the saved December 1, 2026 Doomsdrop post stays in data/announced-drops.json."
     }
   ],
-  "generated_at": "2026-12-30T06:37:18Z"
+  "generated_at": "2026-12-30T14:16:10Z"
 }
